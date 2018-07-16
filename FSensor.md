@@ -1,6 +1,6 @@
 ### What is this thing designed for ?
 The `FSensor` class consists of fast preforming traces object oriented
-instances that are designed to be `@persist`and initialized in expression
+instance that is designed to be `@persist`and initialized in expression
 `first() || dupefinished()`. That way you create the tracer instance once
 and you can use it as many times you need, without creating a new one.
 
@@ -16,7 +16,7 @@ a tracer sensor instance you can take a [look at the example](https://github.com
 ### Can you show me the methods of the class ?
 The description of the API is provided in the table below.
 
-| Creator | Description |
+| Method/Function | Description |
 |---|---|
 | copyFSensor(xfs:) | Returns flash sensor copy instance of the current object |
 | newFSensor(e:) | Returns flash sensor local to the entity by zero origin position, zero direction vector, zero length distance |
@@ -28,7 +28,7 @@ The description of the API is provided in the table below.
 | noFSensor() | Returns invalid flash sensor object |
 | setFSensor(e:vvn) | Returns flash sensor local to the entity by origin position, direction vector, length distance |
 
-| Method | Description |
+| Instance creator | Description |
 |---|---|
 | addEntityHitOnly(xfs:e) | Adds the entity to the flash sensor internal only hit list |
 | addEntityHitSkip(xfs:e) | Adds the entity to the flash sensor internal ignore hit list |
@@ -87,7 +87,7 @@ The description of the API is provided in the table below.
 | remHitSkip(xfs:ss) | Removes the option from the flash sensor internal ignore hit list |
 | setAttachEntity(xfs:e) | Updates the attachment entity of the flash sensor |
 | setAttachEntity(xfs:n) | Updates the ignore world flag of the flash sensor |
-| setCollisionGroup(xfs:n) | Updates flash sensor trace collision group enum COLLISION_GROUP_% |
+| setCollisionGroup(xfs:n) | Updates flash sensor trace collision group enum [COLLISION_GROUP](https://wiki.garrysmod.com/page/Enums/COLLISION_GROUP) |
 | setDirection(xfs:v) | Updates the flash sensor direction vector |
 | setLength(xfs:n) | Updates flash sensor length distance |
 | setMask(xfs:n) | Updates flash sensor trace hit mask enum [MASK](https://wiki.garrysmod.com/page/Enums/MASK) |
