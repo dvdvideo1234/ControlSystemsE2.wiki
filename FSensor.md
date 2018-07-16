@@ -45,39 +45,39 @@ The description of the API is provided in the table below.
 | getDirectionWorld(xfs:) | Returns flash sensor local direction vector converted to attachment entity world axis |
 | getDirectionWorld(xfs:a) | Returns flash sensor local direction vector converted to angle world axis |
 | getDirectionWorld(xfs:e) | Returns flash sensor local direction vector converted to entity world axis |
-| getEntity(xfs:) | Returns the flash sensor sampled trace /Entity/ entity |
-| getFraction(xfs:) | Returns the flash sensor sampled trace /Fraction/ in the interval [0-1] number |
-| getFractionLeftSolid(xfs:) | Returns the flash sensor sampled trace /FractionLeftSolid/ in the interval [0-1] number |
-| getFractionLeftSolidLength(xfs:) | Returns the flash sensor sampled trace /FractionLeftSolid/ multiplied by its length distance number |
-| getFractionLength(xfs:) | Returns the flash sensor sampled trace /Fraction/ multiplied by its length distance number |
-| getHitBox(xfs:) | Returns the flash sensor sampled trace /HitBox/ number |
-| getHitGroup(xfs:) | Returns the flash sensor sampled trace /HitGroup/ group ID number |
-| getHitNormal(xfs:) | Returns flash sensor the sampled trace surface /HitNormal/ vector |
-| getHitPos(xfs:) | Returns the flash sensor sampled trace /HitPos/ location vector |
-| getHitTexture(xfs:) | Returns the flash sensor sampled trace /HitTexture/ string |
+| getEntity(xfs:) | Returns the flash sensor sampled trace `Entity` entity |
+| getFraction(xfs:) | Returns the flash sensor sampled trace `Fraction` in the interval [0-1] number |
+| getFractionLeftSolid(xfs:) | Returns the flash sensor sampled trace `FractionLeftSolid` in the interval [0-1] number |
+| getFractionLeftSolidLength(xfs:) | Returns the flash sensor sampled trace `FractionLeftSolid` multiplied by its length distance number |
+| getFractionLength(xfs:) | Returns the flash sensor sampled trace `Fraction` multiplied by its length distance number |
+| getHitBox(xfs:) | Returns the flash sensor sampled trace `HitBox` number |
+| getHitGroup(xfs:) | Returns the flash sensor sampled trace `HitGroup` group ID number |
+| getHitNormal(xfs:) | Returns flash sensor the sampled trace surface `HitNormal` vector |
+| getHitPos(xfs:) | Returns the flash sensor sampled trace `HitPos` location vector |
+| getHitTexture(xfs:) | Returns the flash sensor sampled trace `HitTexture` string |
 | getIgnoreWorld(xfs:) | Returns the ignore world flag of the flash sensor |
 | getLength(xfs:) | Returns flash sensor length distance |
 | getMask(xfs:) | Returns flash sensor trace hit mask enum [MASK](https://wiki.garrysmod.com/page/Enums/MASK) |
-| getMatType(xfs:) | Returns the flash sensor sampled trace /MatType/ material type number |
-| getNormal(xfs:) | Returns the flash sensor sampled trace /Normal/ aim vector |
+| getMatType(xfs:) | Returns the flash sensor sampled trace `MatType` material type number |
+| getNormal(xfs:) | Returns the flash sensor sampled trace `Normal` aim vector |
 | getOrigin(xfs:) | Returns flash sensor origin position |
 | getOriginLocal(xfs:) | Returns flash sensor world origin position converted to attachment entity local axis |
 | getOriginLocal(xfs:e) | Returns flash sensor world origin position converted to entity local axis |
-| getOriginLocal(xfs:va) | Returns flash sensor world origin position converted to position/angle local axis |
+| getOriginLocal(xfs:va) | Returns flash sensor world origin position converted to position`angle local axis |
 | getOriginWorld(xfs:) | Returns flash sensor local origin position converted to attachment entity world axis |
 | getOriginWorld(xfs:e) | Returns flash sensor local origin position converted to entity world axis |
-| getOriginWorld(xfs:va) | Returns flash sensor local origin position converted to position/angle world axis |
-| getPhysicsBone(xfs:) | Returns the flash sensor sampled trace /PhysicsBone/ ID number |
-| getStartPos(xfs:) | Returns the flash sensor sampled trace /StartPos/ vector |
-| getSurfaceProps(xfs:) | Returns the flash sensor sampled trace /SurfaceProps/ ID type number |
-| getSurfacePropsName(xfs:) | Returns the flash sensor sampled trace /SurfaceProps/ ID type name string |
-| isAllSolid(xfs:) | Returns the flash sensor sampled trace /AllSolid/ flag |
-| isHit(xfs:) | Returns the flash sensor sampled trace /Hit/ flag |
-| isHitNoDraw(xfs:) | Returns the flash sensor sampled trace /HitNoDraw/ flag |
-| isHitNonWorld(xfs:) | Returns the flash sensor sampled trace /HitNonWorld/ flag |
-| isHitSky(xfs:) | Returns the flash sensor sampled trace /HitSky/ flag |
-| isHitWorld(xfs:) | Returns the flash sensor sampled trace /HitWorld/ flag |
-| isStartSolid(xfs:) | Returns the flash sensor sampled trace /StartSolid/ flag |
+| getOriginWorld(xfs:va) | Returns flash sensor local origin position converted to position`angle world axis |
+| getPhysicsBone(xfs:) | Returns the flash sensor sampled trace `PhysicsBone` ID number |
+| getStartPos(xfs:) | Returns the flash sensor sampled trace `StartPos` vector |
+| getSurfaceProps(xfs:) | Returns the flash sensor sampled trace `SurfaceProps` ID type number |
+| getSurfacePropsName(xfs:) | Returns the flash sensor sampled trace `SurfaceProps` ID type name string |
+| isAllSolid(xfs:) | Returns the flash sensor sampled trace `AllSolid` flag |
+| isHit(xfs:) | Returns the flash sensor sampled trace `Hit` flag |
+| isHitNoDraw(xfs:) | Returns the flash sensor sampled trace `HitNoDraw` flag |
+| isHitNonWorld(xfs:) | Returns the flash sensor sampled trace `HitNonWorld` flag |
+| isHitSky(xfs:) | Returns the flash sensor sampled trace `HitSky` flag |
+| isHitWorld(xfs:) | Returns the flash sensor sampled trace `HitWorld` flag |
+| isStartSolid(xfs:) | Returns the flash sensor sampled trace `StartSolid` flag |
 | remEntityHitOnly(xfs:e) | Removes the entity from the flash sensor internal only hit list |
 | remEntityHitSkip(xfs:e) | Removes the entity from the flash sensor internal ignore hit list |
 | remHit(xfs:s) | Removes the option from the flash sensor internal hit preferences |
