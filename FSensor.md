@@ -37,7 +37,7 @@ The description of the API is provided in the table below.
 | addHitSkip(xfs:sn) | Adds the option to the flash sensor internal ignore hit list |
 | addHitSkip(xfs:ss) | Adds the option to the flash sensor internal ignore hit list |
 | getAttachEntity(xfs:) | Returns the attachment entity of the flash sensor |
-| getCollisionGroup(xfs:) | Returns flash sensor trace collision group enum COLLISION_GROUP_% |
+| getCollisionGroup(xfs:) | Returns flash sensor trace collision group enum [COLLISION_GROUP](https://wiki.garrysmod.com/page/Enums/COLLISION_GROUP) |
 | getDirection(xfs:) | Returns flash sensor direction vector |
 | getDirectionLocal(xfs:) | Returns flash sensor world direction vector converted to attachment entity local axis |
 | getDirectionLocal(xfs:a) | Returns flash sensor world direction vector converted to angle local axis |
@@ -57,7 +57,7 @@ The description of the API is provided in the table below.
 | getHitTexture(xfs:) | Returns the flash sensor sampled trace /HitTexture/ string |
 | getIgnoreWorld(xfs:) | Returns the ignore world flag of the flash sensor |
 | getLength(xfs:) | Returns flash sensor length distance |
-| getMask(xfs:) | Returns flash sensor trace hit mask enum MASK_% |
+| getMask(xfs:) | Returns flash sensor trace hit mask enum [MASK](https://wiki.garrysmod.com/page/Enums/MASK) |
 | getMatType(xfs:) | Returns the flash sensor sampled trace /MatType/ material type number |
 | getNormal(xfs:) | Returns the flash sensor sampled trace /Normal/ aim vector |
 | getOrigin(xfs:) | Returns flash sensor origin position |
@@ -90,7 +90,7 @@ The description of the API is provided in the table below.
 | setCollisionGroup(xfs:n) | Updates flash sensor trace collision group enum COLLISION_GROUP_% |
 | setDirection(xfs:v) | Updates the flash sensor direction vector |
 | setLength(xfs:n) | Updates flash sensor length distance |
-| setMask(xfs:n) | Updates flash sensor trace hit mask enum MASK_% |
+| setMask(xfs:n) | Updates flash sensor trace hit mask enum [MASK](https://wiki.garrysmod.com/page/Enums/MASK) |
 | setOrigin(xfs:v) | Updates the flash sensor origin position |
 | smpLocal(xfs:) | Samples the flash sensor and updates the trace result according to attachment entity local axis |
 | smpWorld(xfs:) | Samples the flash sensor and updates the trace result according to the world axis |
