@@ -16,7 +16,7 @@ a tracer sensor instance you can take a [look at the example](https://github.com
 ### Can you show me the methods of the class ?
 The description of the API is provided in the table below.
 
-| Method/Function | Description |
+| Instance creator | Description |
 |---|---|
 | copyFSensor(xfs:) | Returns flash sensor copy instance of the current object |
 | newFSensor(e:) | Returns flash sensor local to the entity by zero origin position, zero direction vector, zero length distance |
@@ -28,7 +28,7 @@ The description of the API is provided in the table below.
 | noFSensor() | Returns invalid flash sensor object |
 | setFSensor(e:vvn) | Returns flash sensor local to the entity by origin position, direction vector, length distance |
 
-| Instance creator | Description |
+| Method/Function | Description |
 |---|---|
 | addEntityHitOnly(xfs:e) | Adds the entity to the flash sensor internal only hit list |
 | addEntityHitSkip(xfs:e) | Adds the entity to the flash sensor internal ignore hit list |
