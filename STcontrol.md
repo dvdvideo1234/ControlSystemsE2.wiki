@@ -25,8 +25,8 @@ The description of the API is provided in the table below.
 | newStControl() | Returns state control object with dynamic sampling time |
 | newStControl(n) | Returns state control object with static sampling time |
 | noStControl() | Returns invalid state control object |
-| Method/Function | Description |
 
+| Method/Function | Description |
 |---|---|
 | dumpConsole(xsc:s) | Dumps state control internal parameters into the console |
 | getBias(xsc:) | Returns state control control bias |
