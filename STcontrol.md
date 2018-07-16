@@ -19,14 +19,14 @@ an instance you can take a [look at the example](https://github.com/dvdvideo1234
 ### Can you show me the methods of the class ?
 The description of the API is provided in the table below.
 
-| Method/Function | Description |
+| Instance creator | Description |
 |---|---|
 | copyStControl(xsc:) | Returns state control object copy instance |
 | newStControl() | Returns state control object with dynamic sampling time |
 | newStControl(n) | Returns state control object with static sampling time |
 | noStControl() | Returns invalid state control object |
+| Method/Function | Description |
 
-| Instance creator | Description |
 |---|---|
 | dumpConsole(xsc:s) | Dumps state control internal parameters into the console |
 | getBias(xsc:) | Returns state control control bias |
