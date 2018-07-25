@@ -16,7 +16,7 @@ a tracer sensor instance you can take a [look at the example](https://github.com
 ### Can you show me the methods of the class ?
 The description of the API is provided in the table below.
 
-|.................Instance creator.................|.Out.|.Description.|
+|.................Instance.creator.................|.Out.|.Description.|
 |--------------------------------------------------|-----|-------------|
 |![image][ref-xfs]:copyFSensor(![image][ref-xxx])|![image][ref-xfs]|Returns flash sensor copy instance of the current object|
 |newFSensor(![image][ref-xxx])|![image][ref-xfs]|Returns flash sensor relative to the world by zero origin position, zero direction vector, zero length distance|
@@ -29,7 +29,7 @@ The description of the API is provided in the table below.
 |![image][ref-e]:setFSensor(![image][ref-v],![image][ref-v])|![image][ref-xfs]|Returns flash sensor local to the entity by origin position, direction vector, zero length distance|
 |![image][ref-e]:setFSensor(![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xfs]|Returns flash sensor local to the entity by origin position, direction vector, length distance|
 
-|...................Class methods..................|.Out.|.Description.|
+|...................Class.methods..................|.Out.|.Description.|
 |--------------------------------------------------|-----|-------------|
 |![image][ref-xfs]:addEntityHitOnly(![image][ref-e])|![image][ref-xfs]|Adds the entity to the flash sensor internal only hit list|
 |![image][ref-xfs]:addEntityHitSkip(![image][ref-e])|![image][ref-xfs]|Adds the entity to the flash sensor internal ignore hit list|
