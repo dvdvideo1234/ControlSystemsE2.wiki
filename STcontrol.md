@@ -1,3 +1,24 @@
+### What is this thing designed for ?
+The `STcontrol` class consists of fast preforming controller object oriented
+instance that is designed to be `@persist`and initialized in expression
+`first() || dupefinished()`. That way you create the controller instance once
+and you can use it as many times you need, without creating a new one.
+
+### How to create an instance then ?
+You can create controller object by calling one of the dedicated factories `newStControl` below 
+either with an argument of sampling time to make the sampling time static or without
+parameter to make it take the value dynamically as something other may slow down the E2.
+Then you must activate the instance `setIsActive(1)` to enable it calculate the control signal,
+apply the current state values `setState` and retrieve the control signal afterwards by calling
+`getControl%`.
+
+### Do you have an example by any chance ?
+The internal type of the class is `xsc` and internal expression type `stcontrol`, so to create 
+an instance you can take a [look at the example](https://github.com/dvdvideo1234/ControlSystemsE2/blob/master/data/Expression2/e2_code_test_stcontrol.txt).
+
+### Can you show me the methods of the class ?
+The description of the API is provided in the table below.
+
 |.................Instance.creator.................|.Out.|.Description.|
 |--------------------------------------------------|-----|-------------|
 |![image][ref-xsc]:copyStControl(![image][ref-xxx])|![image][ref-xsc]|Returns state control object copy instance|
