@@ -1,6 +1,3 @@
-Програмата стартира като '"E:\Documents\Lua-Projs\ZeroBraineIDE\bin\lua.exe" -e "io.stdout:setvbuf('no')" "E:\Documents\Lua-Projs\ZeroBraineIDE\myprograms\wiki-extract\wiki_extract.lua"'.
-Програма 'lua.exe' пусната в 'E:\Documents\Lua-Projs\ZeroBraineIDE\myprograms' (pid: 21084).
-
 |.................Instance.creator.................|.Out.|.Description.|
 |--------------------------------------------------|-----|-------------|
 |![image][ref-xsc]:copyStControl(![image][ref-xxx])|![image][ref-xsc]|Returns state control object copy instance|
@@ -10,41 +7,51 @@
 
 |...................Class.methods..................|.Out.|.Description.|
 |--------------------------------------------------|-----|-------------|
-|![image][ref-xsc]:dumpConsole(![image][ref-s])|![image][ref-xxx]|Dumps state control internal parameters into the console|
-|![image][ref-xsc]:getBias(![image][ref-xxx])|![image][ref-xxx]|Returns state control control bias|
-|![image][ref-xsc]:getControl(![image][ref-xxx])|![image][ref-xxx]|Returns state control automated control signal signal|
-|![image][ref-xsc]:getControlTerm(![image][ref-xxx])|![image][ref-xxx]|Returns state control automated control term signal|
-|![image][ref-xsc]:getControlTermD(![image][ref-xxx])|![image][ref-xxx]|Returns state control derivative automated control term signal|
-|![image][ref-xsc]:getControlTermI(![image][ref-xxx])|![image][ref-xxx]|Returns state control integral automated control term signal|
-|![image][ref-xsc]:getControlTermP(![image][ref-xxx])|![image][ref-xxx]|Returns state control proportional automated control term signal|
-|![image][ref-xsc]:getErrorDelta(![image][ref-xxx])|![image][ref-xxx]|Returns state control process error delta|
-|![image][ref-xsc]:getErrorNow(![image][ref-xxx])|![image][ref-xxx]|Returns state control process current error|
-|![image][ref-xsc]:getErrorOld(![image][ref-xxx])|![image][ref-xxx]|Returns state control process passed error|
-|![image][ref-xsc]:getGain(![image][ref-xxx])|![image][ref-xxx]|Returns state control proportional term gain, integral term gain and derivative term gain|
-|![image][ref-xsc]:getGainD(![image][ref-xxx])|![image][ref-xxx]|Returns state control derivative term gain|
-|![image][ref-xsc]:getGainI(![image][ref-xxx])|![image][ref-xxx]|Returns state control integral term gain|
-|![image][ref-xsc]:getGainID(![image][ref-xxx])|![image][ref-xxx]|Returns state control integral term gain and derivative term gain|
-|![image][ref-xsc]:getGainP(![image][ref-xxx])|![image][ref-xxx]|Returns state control proportional term gain|
-|![image][ref-xsc]:getGainPD(![image][ref-xxx])|![image][ref-xxx]|Returns state control proportional term gain and derivative term gain|
-|![image][ref-xsc]:getGainPI(![image][ref-xxx])|![image][ref-xxx]|Returns state control proportional term gain and integral term gain|
-|![image][ref-xsc]:getManual(![image][ref-xxx])|![image][ref-xxx]|Returns state control manual control signal value|
-|![image][ref-xsc]:getPower(![image][ref-xxx])|![image][ref-xxx]|Returns state control proportional term power, integral term power and derivative term power|
-|![image][ref-xsc]:getPowerD(![image][ref-xxx])|![image][ref-xxx]|Returns state control derivative term power|
-|![image][ref-xsc]:getPowerI(![image][ref-xxx])|![image][ref-xxx]|Returns state control integral term power|
-|![image][ref-xsc]:getPowerID(![image][ref-xxx])|![image][ref-xxx]|Returns state control integral term power and derivative term power|
-|![image][ref-xsc]:getPowerP(![image][ref-xxx])|![image][ref-xxx]|Returns state control proportional term power|
-|![image][ref-xsc]:getPowerPD(![image][ref-xxx])|![image][ref-xxx]|Returns state control proportional term power and derivative term power|
-|![image][ref-xsc]:getPowerPI(![image][ref-xxx])|![image][ref-xxx]|Returns state control proportional term power and integral term power|
-|![image][ref-xsc]:getTimeBench(![image][ref-xxx])|![image][ref-xxx]|Returns state control process benchmark time|
-|![image][ref-xsc]:getTimeDelta(![image][ref-xxx])|![image][ref-xxx]|Returns state control dymamic process time delta|
-|![image][ref-xsc]:getTimeNow(![image][ref-xxx])|![image][ref-xxx]|Returns state control process current time|
-|![image][ref-xsc]:getTimeOld(![image][ref-xxx])|![image][ref-xxx]|Returns state control process passed time|
-|![image][ref-xsc]:getTimeRatio(![image][ref-xxx])|![image][ref-xxx]|Returns state control process time ratio|
-|![image][ref-xsc]:getTimeSample(![image][ref-xxx])|![image][ref-xxx]|Returns state control static process time delta|
-|![image][ref-xsc]:getType(![image][ref-xxx])|![image][ref-xxx]|Returns state control control type|
-|![image][ref-xsc]:getWindup(![image][ref-xxx])|![image][ref-xxx]|Returns state control windup lower bound and windup upper bound|
-|![image][ref-xsc]:getWindupD(![image][ref-xxx])|![image][ref-xxx]|Returns state control windup lower bound|
-|![image][ref-xsc]:getWindupU(![image][ref-xxx])|![image][ref-xxx]|Returns state control windup upper bound|
+|![image][ref-xsc]:dumpConsole(![image][ref-s])|![image][ref-xsc]|Dumps state control internal parameters into the console|
+|![image][ref-xsc]:getBias(![image][ref-xxx])|![image][ref-n]|Returns state control control bias|
+|![image][ref-xsc]:getControl(![image][ref-xxx])|![image][ref-n]|Returns state control automated control signal signal|
+|![image][ref-xsc]:getControlTerm(![image][ref-xxx])|![image][ref-r]|Returns state control automated control term signal|
+|![image][ref-xsc]:getControlTerm(![image][ref-xxx])|![image][ref-v]|Returns state control automated control term signal|
+|![image][ref-xsc]:getControlTermD(![image][ref-xxx])|![image][ref-n]|Returns state control derivative automated control term signal|
+|![image][ref-xsc]:getControlTermI(![image][ref-xxx])|![image][ref-n]|Returns state control integral automated control term signal|
+|![image][ref-xsc]:getControlTermP(![image][ref-xxx])|![image][ref-n]|Returns state control proportional automated control term signal|
+|![image][ref-xsc]:getErrorDelta(![image][ref-xxx])|![image][ref-n]|Returns state control process error delta|
+|![image][ref-xsc]:getErrorNow(![image][ref-xxx])|![image][ref-n]|Returns state control process current error|
+|![image][ref-xsc]:getErrorOld(![image][ref-xxx])|![image][ref-n]|Returns state control process passed error|
+|![image][ref-xsc]:getGain(![image][ref-xxx])|![image][ref-r]|Returns state control proportional term gain, integral term gain and derivative term gain|
+|![image][ref-xsc]:getGain(![image][ref-xxx])|![image][ref-v]|Returns state control proportional term gain, integral term gain and derivative term gain|
+|![image][ref-xsc]:getGainD(![image][ref-xxx])|![image][ref-n]|Returns state control derivative term gain|
+|![image][ref-xsc]:getGainI(![image][ref-xxx])|![image][ref-n]|Returns state control integral term gain|
+|![image][ref-xsc]:getGainID(![image][ref-xxx])|![image][ref-r]|Returns state control integral term gain and derivative term gain|
+|![image][ref-xsc]:getGainID(![image][ref-xxx])|![image][ref-v]|Returns state control integral term gain and derivative term gain|
+|![image][ref-xsc]:getGainP(![image][ref-xxx])|![image][ref-n]|Returns state control proportional term gain|
+|![image][ref-xsc]:getGainPD(![image][ref-xxx])|![image][ref-r]|Returns state control proportional term gain and derivative term gain|
+|![image][ref-xsc]:getGainPD(![image][ref-xxx])|![image][ref-xv2]|Returns state control proportional term gain and derivative term gain|
+|![image][ref-xsc]:getGainPI(![image][ref-xxx])|![image][ref-r]|Returns state control proportional term gain and integral term gain|
+|![image][ref-xsc]:getGainPI(![image][ref-xxx])|![image][ref-xv2]|Returns state control proportional term gain and integral term gain|
+|![image][ref-xsc]:getManual(![image][ref-xxx])|![image][ref-n]|Returns state control manual control signal value|
+|![image][ref-xsc]:getPower(![image][ref-xxx])|![image][ref-r]|Returns state control proportional term power, integral term power and derivative term power|
+|![image][ref-xsc]:getPower(![image][ref-xxx])|![image][ref-v]|Returns state control proportional term power, integral term power and derivative term power|
+|![image][ref-xsc]:getPowerD(![image][ref-xxx])|![image][ref-n]|Returns state control derivative term power|
+|![image][ref-xsc]:getPowerI(![image][ref-xxx])|![image][ref-n]|Returns state control integral term power|
+|![image][ref-xsc]:getPowerID(![image][ref-xxx])|![image][ref-r]|Returns state control integral term power and derivative term power|
+|![image][ref-xsc]:getPowerID(![image][ref-xxx])|![image][ref-xv2]|Returns state control integral term power and derivative term power|
+|![image][ref-xsc]:getPowerP(![image][ref-xxx])|![image][ref-n]|Returns state control proportional term power|
+|![image][ref-xsc]:getPowerPD(![image][ref-xxx])|![image][ref-r]|Returns state control proportional term power and derivative term power|
+|![image][ref-xsc]:getPowerPD(![image][ref-xxx])|![image][ref-xv2]|Returns state control proportional term power and derivative term power|
+|![image][ref-xsc]:getPowerPI(![image][ref-xxx])|![image][ref-r]|Returns state control proportional term power and integral term power|
+|![image][ref-xsc]:getPowerPI(![image][ref-xxx])|![image][ref-xv2]|Returns state control proportional term power and integral term power|
+|![image][ref-xsc]:getTimeBench(![image][ref-xxx])|![image][ref-n]|Returns state control process benchmark time|
+|![image][ref-xsc]:getTimeDelta(![image][ref-xxx])|![image][ref-n]|Returns state control dymamic process time delta|
+|![image][ref-xsc]:getTimeNow(![image][ref-xxx])|![image][ref-n]|Returns state control process current time|
+|![image][ref-xsc]:getTimeOld(![image][ref-xxx])|![image][ref-n]|Returns state control process passed time|
+|![image][ref-xsc]:getTimeRatio(![image][ref-xxx])|![image][ref-n]|Returns state control process time ratio|
+|![image][ref-xsc]:getTimeSample(![image][ref-xxx])|![image][ref-n]|Returns state control static process time delta|
+|![image][ref-xsc]:getType(![image][ref-xxx])|![image][ref-s]|Returns state control control type|
+|![image][ref-xsc]:getWindup(![image][ref-xxx])|![image][ref-r]|Returns state control windup lower bound and windup upper bound|
+|![image][ref-xsc]:getWindup(![image][ref-xxx])|![image][ref-xv2]|Returns state control windup lower bound and windup upper bound|
+|![image][ref-xsc]:getWindupD(![image][ref-xxx])|![image][ref-n]|Returns state control windup lower bound|
+|![image][ref-xsc]:getWindupU(![image][ref-xxx])|![image][ref-n]|Returns state control windup upper bound|
 |![image][ref-xsc]:isActive(![image][ref-xxx])|![image][ref-n]|Checks state control activated working flag|
 |![image][ref-xsc]:isCombined(![image][ref-xxx])|![image][ref-n]|Checks state control combined flag spreading proportional term gain across others|
 |![image][ref-xsc]:isIntegrating(![image][ref-xxx])|![image][ref-n]|Checks integral enabled flag|
@@ -61,7 +68,7 @@
 |![image][ref-xsc]:remWindup(![image][ref-xxx])|![image][ref-xsc]|Removes state control windup lower bound and windup upper bound|
 |![image][ref-xsc]:remWindupD(![image][ref-xxx])|![image][ref-xsc]|Removes state control windup lower bound|
 |![image][ref-xsc]:remWindupU(![image][ref-xxx])|![image][ref-xsc]|Removes state control windup upper bound|
-|![image][ref-xsc]:resState(![image][ref-xxx])|![image][ref-xxx]|Resets state control automated internal parameters|
+|![image][ref-xsc]:resState(![image][ref-xxx])|![image][ref-xsc]|Resets state control automated internal parameters|
 |![image][ref-xsc]:setBias(![image][ref-n])|![image][ref-xsc]|Updates state control control bias|
 |![image][ref-xsc]:setGain(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Updates state control proportional term gain, integral term gain and derivative term gain|
 |![image][ref-xsc]:setGain(![image][ref-r])|![image][ref-xsc]|Updates state control proportional term gain, integral term gain and derivative term gain|
@@ -86,38 +93,21 @@
 |![image][ref-xsc]:setPower(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Updates state control proportional term power, integral term power and derivative term power|
 |![image][ref-xsc]:setPower(![image][ref-r])|![image][ref-xsc]|Updates state control proportional term power, integral term power and derivative term power|
 |![image][ref-xsc]:setPower(![image][ref-v])|![image][ref-xsc]|Updates state control proportional term power, integral term power and derivative term power|
-|![image][ref-xsc]:setPowerD(![image][ref-n])|![image][ref-xsc]|Updates state control derivative term power|
-|![image][ref-xsc]:setPowerI(![image][ref-n])|![image][ref-xsc]|Updates state control integral term power|
 |![image][ref-xsc]:setPowerID(![image][ref-n],![image][ref-n])|![image][ref-xsc]|Updates state control integral term power and derivative term power|
-|![image][ref-xsc]:setPowerID(![image][ref-r])|![image][ref-xsc]|Updates state control integral term power and derivative term power|
 |![image][ref-xsc]:setPowerID(![image][ref-xv2])|![image][ref-xsc]|Updates state control derivative term power and derivative term power|
-|![image][ref-xsc]:setPowerP(![image][ref-n])|![image][ref-xsc]|Updates state control proportional term power|
+|![image][ref-xsc]:setPowerID(![image][ref-xv2])|![image][ref-xsc]|Updates state control derivative term power and derivative term power|
 |![image][ref-xsc]:setPowerPD(![image][ref-n],![image][ref-n])|![image][ref-xsc]|Updates state control proportional term power and derivative term power|
-|![image][ref-xsc]:setPowerPD(![image][ref-r])|![image][ref-xsc]|Updates state control proportional term power and derivative term power|
+|![image][ref-xsc]:setPowerPD(![image][ref-xv2])|![image][ref-xsc]|Updates state control proportional term power and derivative term power|
 |![image][ref-xsc]:setPowerPD(![image][ref-xv2])|![image][ref-xsc]|Updates state control proportional term power and derivative term power|
 |![image][ref-xsc]:setPowerPI(![image][ref-n],![image][ref-n])|![image][ref-xsc]|Updates state control proportional term power and integral term power|
-|![image][ref-xsc]:setPowerPI(![image][ref-r])|![image][ref-xsc]|Updates state control proportional term power and integral term power|
+|![image][ref-xsc]:setPowerPI(![image][ref-xv2])|![image][ref-xsc]|Updates state control proportional term power and integral term power|
 |![image][ref-xsc]:setPowerPI(![image][ref-xv2])|![image][ref-xsc]|Updates state control proportional term power and integral term power|
 |![image][ref-xsc]:setState(![image][ref-n],![image][ref-n])|![image][ref-xsc]|Works state control automated internal parameters|
-|![image][ref-xsc]:setTimeSample(![image][ref-xxx])|![image][ref-xsc]|Updates state control static process time delta|
 |![image][ref-xsc]:setWindup(![image][ref-n],![image][ref-n])|![image][ref-xsc]|Updates state control windup lower bound and windup upper bound|
 |![image][ref-xsc]:setWindup(![image][ref-r])|![image][ref-xsc]|Updates state control windup lower bound and windup upper bound|
 |![image][ref-xsc]:setWindup(![image][ref-xv2])|![image][ref-xsc]|Updates state control windup lower bound and windup upper bound|
 |![image][ref-xsc]:setWindupD(![image][ref-n])|![image][ref-xsc]|Updates state control windup lower bound|
 |![image][ref-xsc]:setWindupU(![image][ref-n])|![image][ref-xsc]|Updates state control windup upper bound|
-
-|Icon|Description|
-|---|---|
-|![image][ref-a]|Angle|
-|![image][ref-e]|Entity|
-|![image][ref-n]|Number|
-|![image][ref-r]|Array|
-|![image][ref-s]|String|
-|![image][ref-v]|Vector 3D|
-|![image][ref-xv2]|Vactor 2D|
-|![image][ref-xfs]|Flash sensor class|
-|![image][ref-xsc]|State controller class|
-|![image][ref-xxx]|Void value |
 
 [ref-a]: https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/types/type-a.jpg
 [ref-e]: https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/types/type-e.jpg
@@ -129,4 +119,3 @@
 [ref-xfs]: https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/types/type-xfs.jpg
 [ref-xsc]: https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/types/type-xsc.jpg
 [ref-xxx]: https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/types/type-xxx.jpg
-Програмата завършена за 0.34 секунди (pid: 21084).
