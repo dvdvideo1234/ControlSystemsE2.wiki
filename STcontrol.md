@@ -13,7 +13,7 @@ apply the current state values `setState` and retrieve the control signal afterw
 `getControl%`.
 
 ### Do you have an example by any chance?
-The internal type of the class is `xsc` ![image][ref-xsc] and internal expression type `stcontrol`, so to create 
+The internal type of the class is `xsc` and internal expression type `stcontrol`, so to create 
 an instance you can take a [look at the example](https://github.com/dvdvideo1234/ControlSystemsE2/blob/master/data/Expression2/e2_code_test_stcontrol.txt).
 
 ### Can you show me the methods of the class?
