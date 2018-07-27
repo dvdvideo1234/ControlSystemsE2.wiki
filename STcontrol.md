@@ -127,6 +127,7 @@ The description of the API is provided in the table below.
 |![image][ref-xsc]:setPowerPI(![image][ref-r])|![image][ref-xsc]|Updates state control proportional term power and integral term power|
 |![image][ref-xsc]:setPowerPI(![image][ref-xv2])|![image][ref-xsc]|Updates state control proportional term power and integral term power|
 |![image][ref-xsc]:setState(![image][ref-n],![image][ref-n])|![image][ref-xsc]|Works state control automated internal parameters|
+|![image][ref-xsc]:setTimeSample(![image][ref-n])|![image][ref-xsc]|Updates state control static process time delta|
 |![image][ref-xsc]:setWindup(![image][ref-n],![image][ref-n])|![image][ref-xsc]|Updates state control windup lower bound and windup upper bound|
 |![image][ref-xsc]:setWindup(![image][ref-r])|![image][ref-xsc]|Updates state control windup lower bound and windup upper bound|
 |![image][ref-xsc]:setWindup(![image][ref-xv2])|![image][ref-xsc]|Updates state control windup lower bound and windup upper bound|
