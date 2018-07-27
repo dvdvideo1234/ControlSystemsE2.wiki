@@ -114,14 +114,17 @@ The description of the API is provided in the table below.
 |![image][ref-xsc]:setPower(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Updates state control proportional term power, integral term power and derivative term power|
 |![image][ref-xsc]:setPower(![image][ref-r])|![image][ref-xsc]|Updates state control proportional term power, integral term power and derivative term power|
 |![image][ref-xsc]:setPower(![image][ref-v])|![image][ref-xsc]|Updates state control proportional term power, integral term power and derivative term power|
+|![image][ref-xsc]:setPowerD(![image][ref-n])|![image][ref-xsc]|Updates state control derivative term power|
+|![image][ref-xsc]:setPowerI(![image][ref-n])|![image][ref-xsc]|Updates state control integral term power|
 |![image][ref-xsc]:setPowerID(![image][ref-n],![image][ref-n])|![image][ref-xsc]|Updates state control integral term power and derivative term power|
+|![image][ref-xsc]:setPowerID(![image][ref-r])|![image][ref-xsc]|Updates state control integral term power and derivative term power|
 |![image][ref-xsc]:setPowerID(![image][ref-xv2])|![image][ref-xsc]|Updates state control derivative term power and derivative term power|
-|![image][ref-xsc]:setPowerID(![image][ref-xv2])|![image][ref-xsc]|Updates state control derivative term power and derivative term power|
+|![image][ref-xsc]:setPowerP(![image][ref-n])|![image][ref-xsc]|Updates state control proportional term power|
 |![image][ref-xsc]:setPowerPD(![image][ref-n],![image][ref-n])|![image][ref-xsc]|Updates state control proportional term power and derivative term power|
-|![image][ref-xsc]:setPowerPD(![image][ref-xv2])|![image][ref-xsc]|Updates state control proportional term power and derivative term power|
+|![image][ref-xsc]:setPowerPD(![image][ref-r])|![image][ref-xsc]|Updates state control proportional term power and derivative term power|
 |![image][ref-xsc]:setPowerPD(![image][ref-xv2])|![image][ref-xsc]|Updates state control proportional term power and derivative term power|
 |![image][ref-xsc]:setPowerPI(![image][ref-n],![image][ref-n])|![image][ref-xsc]|Updates state control proportional term power and integral term power|
-|![image][ref-xsc]:setPowerPI(![image][ref-xv2])|![image][ref-xsc]|Updates state control proportional term power and integral term power|
+|![image][ref-xsc]:setPowerPI(![image][ref-r])|![image][ref-xsc]|Updates state control proportional term power and integral term power|
 |![image][ref-xsc]:setPowerPI(![image][ref-xv2])|![image][ref-xsc]|Updates state control proportional term power and integral term power|
 |![image][ref-xsc]:setState(![image][ref-n],![image][ref-n])|![image][ref-xsc]|Works state control automated internal parameters|
 |![image][ref-xsc]:setWindup(![image][ref-n],![image][ref-n])|![image][ref-xsc]|Updates state control windup lower bound and windup upper bound|
