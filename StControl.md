@@ -1,5 +1,5 @@
 ### What is this thing designed for?
-The `STcontrol` class consists of fast performing controller object-oriented
+The `StControl` class consists of fast performing controller object-oriented
 instance that is designed to be `@persist`and initialized in expression
 `first() || dupefinished()`. That way you create the controller instance once
 and you can use it as many times as you need, without creating a new one.
