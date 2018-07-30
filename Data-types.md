@@ -9,8 +9,8 @@ Here are all the icons for the data types of this addon summarized in the table 
 |![image][ref-s]|String|
 |![image][ref-v]|Vector 3D|
 |![image][ref-xv2]|Vactor 2D|
-|![image][ref-xfs]|Flash sensor class|
-|![image][ref-xsc]|State controller class|
+|![image][ref-xfs]|[Flash sensor class](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/FSensor)|
+|![image][ref-xsc]|[State controller class](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/StControl)|
 |![image][ref-xxx]|Void value |
 
 [ref-a]: https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/types/type-a.jpg
