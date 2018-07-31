@@ -19,15 +19,15 @@ an instance you can take a [look at the example](https://github.com/dvdvideo1234
 ### Can you show me the methods of the class?
 The description of the API is provided in the table below.
 
-|.................Instance.creator.................|.Out.|.Description.|
-|--------------------------------------------------|-----|-------------|
+|............Instance.creator............|.Out.|.Description.|
+|----------------------------------------|-----|-------------|
 |![image][ref-xsc]:copyStControl(![image][ref-xxx])|![image][ref-xsc]|Returns state control object copy instance|
 |newStControl(![image][ref-xxx])|![image][ref-xsc]|Returns state control object with dynamic sampling time|
 |newStControl(![image][ref-n])|![image][ref-xsc]|Returns state control object with static sampling time|
 |noStControl(![image][ref-xxx])|![image][ref-xsc]|Returns invalid state control object|
 
-|...................Class.methods..................|.Out.|.Description.|
-|--------------------------------------------------|-----|-------------|
+|..............Class.methods.............|.Out.|.Description.|
+|----------------------------------------|-----|-------------|
 |![image][ref-xsc]:dumpConsole(![image][ref-s])|![image][ref-xsc]|Dumps state control internal parameters into the console|
 |![image][ref-xsc]:getBias(![image][ref-xxx])|![image][ref-n]|Returns state control control bias|
 |![image][ref-xsc]:getControl(![image][ref-xxx])|![image][ref-n]|Returns state control automated control signal signal|
@@ -154,3 +154,4 @@ The description of the API is provided in the table below.
 [ref-xfs]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xfs.png
 [ref-xsc]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xsc.png
 [ref-xxx]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xxx.png
+
