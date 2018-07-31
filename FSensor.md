@@ -38,7 +38,7 @@ The description of the API is provided in the table below.
 |![image][ref-xfs]:addHitSkip(![image][ref-s],![image][ref-n])|![image][ref-xfs]|Adds the option to the flash sensor internal ignore hit list|
 |![image][ref-xfs]:addHitSkip(![image][ref-s],![image][ref-s])|![image][ref-xfs]|Adds the option to the flash sensor internal ignore hit list|
 |![image][ref-xfs]:getAttachEntity(![image][ref-xxx])|![image][ref-e]|Returns the attachment entity of the flash sensor|
-|![image][ref-xfs]:getCollisionGroup(![image][ref-xxx])|![image][ref-n]|Returns flash sensor trace collision group enums [COLLISION_GROUP](https://wiki.garrysmod.com/page/Enums/COLLISION_GROUP)|
+|![image][ref-xfs]:getCollisionGroup(![image][ref-xxx])|![image][ref-n]|Returns flash sensor trace collision group enums [`COLLISION_GROUP`](https://wiki.garrysmod.com/page/Enums/COLLISION_GROUP)|
 |![image][ref-xfs]:getDirection(![image][ref-xxx])|![image][ref-v]|Returns flash sensor direction vector|
 |![image][ref-xfs]:getDirectionLocal(![image][ref-xxx])|![image][ref-v]|Returns flash sensor world direction vector converted to attachment entity local axis|
 |![image][ref-xfs]:getDirectionLocal(![image][ref-a])|![image][ref-v]|Returns flash sensor world direction vector converted to angle local axis|
@@ -47,30 +47,30 @@ The description of the API is provided in the table below.
 |![image][ref-xfs]:getDirectionWorld(![image][ref-a])|![image][ref-v]|Returns flash sensor local direction vector converted to angle world axis|
 |![image][ref-xfs]:getDirectionWorld(![image][ref-e])|![image][ref-v]|Returns flash sensor local direction vector converted to entity world axis|
 |![image][ref-xfs]:getEntity(![image][ref-xxx])|![image][ref-e]|Returns the flash sensor sampled trace `Entity` entity|
-|![image][ref-xfs]:getFraction(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor sampled trace `Fraction` in the interval [0-1] number|
-|![image][ref-xfs]:getFractionLeftSolid(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor sampled trace `FractionLeftSolid` in the interval [0-1] number|
+|![image][ref-xfs]:getFraction(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor sampled trace `Fraction` in the interval `[0-1]` number|
+|![image][ref-xfs]:getFractionLeftSolid(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor sampled trace `FractionLeftSolid` in the interval `[0-1]` number|
 |![image][ref-xfs]:getFractionLeftSolidLength(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor sampled trace `FractionLeftSolid` multiplied by its length distance number|
 |![image][ref-xfs]:getFractionLength(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor sampled trace `Fraction` multiplied by its length distance number|
 |![image][ref-xfs]:getHitBox(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor sampled trace `HitBox` number|
-|![image][ref-xfs]:getHitGroup(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor sampled trace `HitGroup` group ID number|
+|![image][ref-xfs]:getHitGroup(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor sampled trace `HitGroup` group `ID` number|
 |![image][ref-xfs]:getHitNormal(![image][ref-xxx])|![image][ref-v]|Returns flash sensor the sampled trace surface `HitNormal` vector|
 |![image][ref-xfs]:getHitPos(![image][ref-xxx])|![image][ref-v]|Returns the flash sensor sampled trace `HitPos` location vector|
 |![image][ref-xfs]:getHitTexture(![image][ref-xxx])|![image][ref-s]|Returns the flash sensor sampled trace `HitTexture` string|
 |![image][ref-xfs]:getLength(![image][ref-xxx])|![image][ref-n]|Returns flash sensor length distance|
-|![image][ref-xfs]:getMask(![image][ref-xxx])|![image][ref-n]|Returns flash sensor trace hit mask enums [MASK](https://wiki.garrysmod.com/page/Enums/MASK)|
+|![image][ref-xfs]:getMask(![image][ref-xxx])|![image][ref-n]|Returns flash sensor trace hit mask enums [`MASK`](https://wiki.garrysmod.com/page/Enums/MASK)|
 |![image][ref-xfs]:getMatType(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor sampled trace `MatType` material type number|
 |![image][ref-xfs]:getNormal(![image][ref-xxx])|![image][ref-v]|Returns the flash sensor sampled trace `Normal` aim vector|
 |![image][ref-xfs]:getOrigin(![image][ref-xxx])|![image][ref-v]|Returns flash sensor origin position|
 |![image][ref-xfs]:getOriginLocal(![image][ref-xxx])|![image][ref-v]|Returns flash sensor world origin position converted to attachment entity local axis|
 |![image][ref-xfs]:getOriginLocal(![image][ref-e])|![image][ref-v]|Returns flash sensor world origin position converted to entity local axis|
-|![image][ref-xfs]:getOriginLocal(![image][ref-v],![image][ref-a])|![image][ref-v]|Returns flash sensor world origin position converted to position`angle local axis|
+|![image][ref-xfs]:getOriginLocal(![image][ref-v],![image][ref-a])|![image][ref-v]|Returns flash sensor world origin position converted to position/angle local axis|
 |![image][ref-xfs]:getOriginWorld(![image][ref-xxx])|![image][ref-v]|Returns flash sensor local origin position converted to attachment entity world axis|
 |![image][ref-xfs]:getOriginWorld(![image][ref-e])|![image][ref-v]|Returns flash sensor local origin position converted to entity world axis|
-|![image][ref-xfs]:getOriginWorld(![image][ref-v],![image][ref-a])|![image][ref-v]|Returns flash sensor local origin position converted to position`angle world axis|
-|![image][ref-xfs]:getPhysicsBone(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor sampled trace `PhysicsBone` ID number|
+|![image][ref-xfs]:getOriginWorld(![image][ref-v],![image][ref-a])|![image][ref-v]|Returns flash sensor local origin position converted to position/angle world axis|
+|![image][ref-xfs]:getPhysicsBone(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor sampled trace `PhysicsBone` `ID` number|
 |![image][ref-xfs]:getStartPos(![image][ref-xxx])|![image][ref-v]|Returns the flash sensor sampled trace `StartPos` vector|
-|![image][ref-xfs]:getSurfaceProps(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor sampled trace `SurfaceProps` ID type number|
-|![image][ref-xfs]:getSurfacePropsName(![image][ref-xxx])|![image][ref-s]|Returns the flash sensor sampled trace `SurfaceProps` ID type name string|
+|![image][ref-xfs]:getSurfaceProps(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor sampled trace `SurfaceProps` `ID` type number|
+|![image][ref-xfs]:getSurfacePropsName(![image][ref-xxx])|![image][ref-s]|Returns the flash sensor sampled trace `SurfaceProps` `ID` type name string|
 |![image][ref-xfs]:isAllSolid(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor sampled trace `AllSolid` flag|
 |![image][ref-xfs]:isHit(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor sampled trace `Hit` flag|
 |![image][ref-xfs]:isHitNoDraw(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor sampled trace `HitNoDraw` flag|
@@ -87,22 +87,32 @@ The description of the API is provided in the table below.
 |![image][ref-xfs]:remHitSkip(![image][ref-s],![image][ref-n])|![image][ref-xfs]|Removes the option from the flash sensor internal ignore hit list|
 |![image][ref-xfs]:remHitSkip(![image][ref-s],![image][ref-s])|![image][ref-xfs]|Removes the option from the flash sensor internal ignore hit list|
 |![image][ref-xfs]:setAttachEntity(![image][ref-e])|![image][ref-xfs]|Updates the attachment entity of the flash sensor|
-|![image][ref-xfs]:setCollisionGroup(![image][ref-n])|![image][ref-xfs]|Updates flash sensor trace collision group enums [COLLISION_GROUP](https://wiki.garrysmod.com/page/Enums/COLLISION_GROUP)|
+|![image][ref-xfs]:setCollisionGroup(![image][ref-n])|![image][ref-xfs]|Updates flash sensor trace collision group enums [`COLLISION_GROUP`](https://wiki.garrysmod.com/page/Enums/COLLISION_GROUP)|
 |![image][ref-xfs]:setDirection(![image][ref-v])|![image][ref-xfs]|Updates the flash sensor direction vector|
 |![image][ref-xfs]:setIsIgnoreWorld(![image][ref-n])|![image][ref-xfs]|Updates the ignore world flag of the flash sensor|
 |![image][ref-xfs]:setLength(![image][ref-n])|![image][ref-xfs]|Updates flash sensor length distance|
-|![image][ref-xfs]:setMask(![image][ref-n])|![image][ref-xfs]|Updates flash sensor trace hit mask enums [MASK](https://wiki.garrysmod.com/page/Enums/MASK)|
+|![image][ref-xfs]:setMask(![image][ref-n])|![image][ref-xfs]|Updates flash sensor trace hit mask enums [`MASK`](https://wiki.garrysmod.com/page/Enums/MASK)|
 |![image][ref-xfs]:setOrigin(![image][ref-v])|![image][ref-xfs]|Updates the flash sensor origin position|
 |![image][ref-xfs]:smpLocal(![image][ref-xxx])|![image][ref-xfs]|Samples the flash sensor and updates the trace result according to attachment entity local axis|
 |![image][ref-xfs]:smpWorld(![image][ref-xxx])|![image][ref-xfs]|Samples the flash sensor and updates the trace result according to the world axis|
 
-[ref-a]: https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/types/type-a.jpg
-[ref-e]: https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/types/type-e.jpg
-[ref-n]: https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/types/type-n.jpg
-[ref-r]: https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/types/type-r.jpg
-[ref-s]: https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/types/type-s.jpg
-[ref-v]: https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/types/type-v.jpg
-[ref-xv2]: https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/types/type-xv2.jpg
-[ref-xfs]: https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/types/type-xfs.jpg
-[ref-xsc]: https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/types/type-xsc.jpg
-[ref-xxx]: https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/types/type-xxx.jpg
+[ref-a]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-a.png
+[ref-b]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-b.png
+[ref-c]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-c.png
+[ref-e]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-e.png
+[ref-xm2]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xm2.png
+[ref-m]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-m.png
+[ref-xm4]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xm4.png
+[ref-n]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-n.png
+[ref-q]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-q.png
+[ref-r]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-r.png
+[ref-s]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-s.png
+[ref-t]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-t.png
+[ref-xv2]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xv2.png
+[ref-v]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-v.png
+[ref-xv4]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xv4.png
+[ref-xrd]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xrd.png
+[ref-xwl]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xwl.png
+[ref-xfs]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xfs.png
+[ref-xsc]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xsc.png
+[ref-xxx]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xxx.png
