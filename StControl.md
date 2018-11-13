@@ -7,7 +7,7 @@ and you can use it as many times as you need, without creating a new one.
 ### How to create an instance then?
 You can create a controller object by calling one of the dedicated factories `newStControl` below 
 either with an argument of sampling time to make the sampling time static or without
-a parameter to make it take the value dynamically as something other may slow down the E2.
+a parameter to make it take the value dynamically as some other thing may slow down the E2.
 Then you must activate the instance `setIsActive(1)` to enable it to calculate the control signal,
 apply the current state values `setState` and retrieve the control signal afterward by calling
 `getControl%`.
