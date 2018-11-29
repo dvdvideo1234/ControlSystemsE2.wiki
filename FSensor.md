@@ -4,7 +4,7 @@ instance that is designed to be `@persist`and initialized in expression
 `first() || dupefinished()`. That way you create the tracer instance once
 and you can use it as many times as you need, without creating a new one.
 
-### What console variable can be used to setup it
+### What console variables can be used to setup it
 ```
 wire_expression2_fsensor_skip > Contains trace generator blacklisted methods ( ex. GetSkin/GetModel/IsVehicle )
 wire_expression2_fsensor_only > Contains trace generator whitelisted methods ( ex. GetSkin/GetModel/IsVehicle )
