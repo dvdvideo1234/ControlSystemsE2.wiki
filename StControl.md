@@ -4,7 +4,7 @@ instance that is designed to be `@persist`and initialized in expression
 `first() || dupefinished()`. That way you create the controller instance once
 and you can use it as many times as you need, without creating a new one.
 
-### What console variable can be used to setup it
+### What console variables can be used to setup it
 ```
 wire_expression2_stcontrol_max > Contains the maximum inctances that can exist on the server ( def. 20 )
 ```
