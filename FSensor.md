@@ -4,6 +4,13 @@ instance that is designed to be `@persist`and initialized in expression
 `first() || dupefinished()`. That way you create the tracer instance once
 and you can use it as many times as you need, without creating a new one.
 
+### What console variable can be used to setup it
+```
+wire_expression2_fsensor_skip > Contains trace generator blacklisted methods ( ex. GetSkin/GetModel/IsVehicle )
+wire_expression2_fsensor_only > Contains trace generator whitelisted methods ( ex. GetSkin/GetModel/IsVehicle )
+wire_expression2_fsensor_max > Contains the maximum inctances that can exist on the server ( def. 30 )
+```
+
 ### How to create an instance then?
 You can create a local trace sensor object by attaching it to a base entity. When sampled
 locally, it will use this attachment entity to orient its direction and length in pure Lua.
