@@ -15,6 +15,8 @@ wire_expression2_fsensor_max > Contains the maximum inctances that can exist on 
 You can create a local trace sensor object by attaching it to a base entity. When sampled
 locally, it will use this attachment entity to orient its direction and length in pure Lua.
 You can also call the class constructor without an entity to make it world-space based.
+Remember that negating the trace sensor length will result in negating the trace direction.
+That is used because the trace sensor length must always be positive so the direction is reversed instead.
 
 ### Do you have an example by any chance?
 The internal type of the class is `xfs` and internal expression type `fsensor`, so to create 
