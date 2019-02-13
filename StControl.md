@@ -30,11 +30,11 @@ The description of the API is provided in the table below.
 |maxStControl(![image][ref-xxx])|![image][ref-n]|Returns the upper state control count|
 |newStControl(![image][ref-xxx])|![image][ref-xsc]|Returns state control object with dynamic sampling time|
 |newStControl(![image][ref-n])|![image][ref-xsc]|Returns state control object with static sampling time|
+|![image][ref-xsc]:newStControl(![image][ref-xxx])|![image][ref-xsc]|Returns state control object copy instance|
 |noStControl(![image][ref-xxx])|![image][ref-xsc]|Returns invalid state control object|
 
 |..............Class.methods.............|.Out.|.Description.|
 |----------------------------------------|-----|-------------|
-|![image][ref-xsc]:copy(![image][ref-xxx])|![image][ref-xsc]|Returns state control object copy instance|
 |![image][ref-xsc]:dumpConsole(![image][ref-s])|![image][ref-xsc]|Dumps state control internal parameters into the console|
 |![image][ref-xsc]:getBias(![image][ref-xxx])|![image][ref-n]|Returns state control control bias|
 |![image][ref-xsc]:getControl(![image][ref-xxx])|![image][ref-n]|Returns state control automated control signal signal|
