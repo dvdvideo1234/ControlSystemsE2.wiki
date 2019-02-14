@@ -33,7 +33,6 @@ The description of the API is provided in the table below.
 |newFSensor(![image][ref-v])|![image][ref-xfs]|Returns flash sensor relative to the world by origin position, zero direction vector, zero length distance|
 |newFSensor(![image][ref-v],![image][ref-v])|![image][ref-xfs]|Returns flash sensor relative to the world by origin position, direction vector, zero length distance|
 |newFSensor(![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xfs]|Returns flash sensor relative to the world by origin position, direction vector, length distance|
-|![image][ref-xfs]:newFSensor(![image][ref-xxx])|![image][ref-xfs]|Returns flash sensor copy instance of the current object|
 |noFSensor(![image][ref-xxx])|![image][ref-xfs]|Returns invalid flash sensor object|
 |![image][ref-e]:setFSensor(![image][ref-xxx])|![image][ref-xfs]|Returns flash sensor local to the entity by zero origin position, zero direction vector, zero length distance|
 |![image][ref-e]:setFSensor(![image][ref-v])|![image][ref-xfs]|Returns flash sensor local to the entity by origin position, zero direction vector, zero length distance|
@@ -50,6 +49,7 @@ The description of the API is provided in the table below.
 |![image][ref-xfs]:addHitSkip(![image][ref-s],![image][ref-s])|![image][ref-xfs]|Adds the option to the flash sensor internal ignore hit list|
 |![image][ref-xfs]:getAttachEntity(![image][ref-xxx])|![image][ref-e]|Returns the attachment entity of the flash sensor|
 |![image][ref-xfs]:getCollisionGroup(![image][ref-xxx])|![image][ref-n]|Returns flash sensor trace collision group enums [`COLLISION_GROUP`](https://wiki.garrysmod.com/page/Enums/%s)|
+|![image][ref-xfs]:getCopy(![image][ref-xxx])|![image][ref-xfs]|Returns flash sensor copy instance of the current object|
 |![image][ref-xfs]:getDirection(![image][ref-xxx])|![image][ref-v]|Returns flash sensor direction vector|
 |![image][ref-xfs]:getDirectionLocal(![image][ref-xxx])|![image][ref-v]|Returns flash sensor world direction vector converted to attachment entity local axis|
 |![image][ref-xfs]:getDirectionLocal(![image][ref-a])|![image][ref-v]|Returns flash sensor world direction vector converted to angle local axis|
@@ -97,7 +97,7 @@ The description of the API is provided in the table below.
 |![image][ref-xfs]:remHitOnly(![image][ref-s],![image][ref-s])|![image][ref-xfs]|Removes the option from the flash sensor internal only hit list|
 |![image][ref-xfs]:remHitSkip(![image][ref-s],![image][ref-n])|![image][ref-xfs]|Removes the option from the flash sensor internal ignore hit list|
 |![image][ref-xfs]:remHitSkip(![image][ref-s],![image][ref-s])|![image][ref-xfs]|Removes the option from the flash sensor internal ignore hit list|
-|![image][ref-xfs]:remove(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor from the list|
+|![image][ref-xfs]:remSelf(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor from the list|
 |![image][ref-xfs]:setAttachEntity(![image][ref-e])|![image][ref-xfs]|Updates the attachment entity of the flash sensor|
 |![image][ref-xfs]:setCollisionGroup(![image][ref-n])|![image][ref-xfs]|Updates flash sensor trace collision group enums [`COLLISION_GROUP`](https://wiki.garrysmod.com/page/Enums/%s)|
 |![image][ref-xfs]:setDirection(![image][ref-v])|![image][ref-xfs]|Updates the flash sensor direction vector|
