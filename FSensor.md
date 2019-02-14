@@ -48,7 +48,7 @@ The description of the API is provided in the table below.
 |![image][ref-xfs]:addHitSkip(![image][ref-s],![image][ref-n])|![image][ref-xfs]|Adds the option to the flash sensor internal ignore hit list|
 |![image][ref-xfs]:addHitSkip(![image][ref-s],![image][ref-s])|![image][ref-xfs]|Adds the option to the flash sensor internal ignore hit list|
 |![image][ref-xfs]:getAttachEntity(![image][ref-xxx])|![image][ref-e]|Returns the attachment entity of the flash sensor|
-|![image][ref-xfs]:getCollisionGroup(![image][ref-xxx])|![image][ref-n]|Returns flash sensor trace collision group enums [`COLLISION_GROUP`](https://wiki.garrysmod.com/page/Enums/%s)|
+|![image][ref-xfs]:getCollisionGroup(![image][ref-xxx])|![image][ref-n]|Returns flash sensor trace collision group enums [`COLLISION_GROUP`](https://wiki.garrysmod.com/page/Enums/COLLISION_GROUP)|
 |![image][ref-xfs]:getCopy(![image][ref-xxx])|![image][ref-xfs]|Returns flash sensor copy instance of the current object|
 |![image][ref-xfs]:getDirection(![image][ref-xxx])|![image][ref-v]|Returns flash sensor direction vector|
 |![image][ref-xfs]:getDirectionLocal(![image][ref-xxx])|![image][ref-v]|Returns flash sensor world direction vector converted to attachment entity local axis|
@@ -68,7 +68,7 @@ The description of the API is provided in the table below.
 |![image][ref-xfs]:getHitPos(![image][ref-xxx])|![image][ref-v]|Returns the flash sensor sampled trace `HitPos` location vector|
 |![image][ref-xfs]:getHitTexture(![image][ref-xxx])|![image][ref-s]|Returns the flash sensor sampled trace `HitTexture` string|
 |![image][ref-xfs]:getLength(![image][ref-xxx])|![image][ref-n]|Returns flash sensor length distance|
-|![image][ref-xfs]:getMask(![image][ref-xxx])|![image][ref-n]|Returns flash sensor trace hit mask enums [`MASK`](https://wiki.garrysmod.com/page/Enums/%s)|
+|![image][ref-xfs]:getMask(![image][ref-xxx])|![image][ref-n]|Returns flash sensor trace hit mask enums [`MASK`](https://wiki.garrysmod.com/page/Enums/MASK)|
 |![image][ref-xfs]:getMatType(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor sampled trace `MatType` material type number|
 |![image][ref-xfs]:getNormal(![image][ref-xxx])|![image][ref-v]|Returns the flash sensor sampled trace `Normal` aim vector|
 |![image][ref-xfs]:getOrigin(![image][ref-xxx])|![image][ref-v]|Returns flash sensor origin position|
@@ -99,11 +99,11 @@ The description of the API is provided in the table below.
 |![image][ref-xfs]:remHitSkip(![image][ref-s],![image][ref-s])|![image][ref-xfs]|Removes the option from the flash sensor internal ignore hit list|
 |![image][ref-xfs]:remSelf(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor from the list|
 |![image][ref-xfs]:setAttachEntity(![image][ref-e])|![image][ref-xfs]|Updates the attachment entity of the flash sensor|
-|![image][ref-xfs]:setCollisionGroup(![image][ref-n])|![image][ref-xfs]|Updates flash sensor trace collision group enums [`COLLISION_GROUP`](https://wiki.garrysmod.com/page/Enums/%s)|
+|![image][ref-xfs]:setCollisionGroup(![image][ref-n])|![image][ref-xfs]|Updates flash sensor trace collision group enums [`COLLISION_GROUP`](https://wiki.garrysmod.com/page/Enums/COLLISION_GROUP)|
 |![image][ref-xfs]:setDirection(![image][ref-v])|![image][ref-xfs]|Updates the flash sensor direction vector|
 |![image][ref-xfs]:setIsIgnoreWorld(![image][ref-n])|![image][ref-xfs]|Updates the ignore world flag of the flash sensor|
 |![image][ref-xfs]:setLength(![image][ref-n])|![image][ref-xfs]|Updates flash sensor length distance|
-|![image][ref-xfs]:setMask(![image][ref-n])|![image][ref-xfs]|Updates flash sensor trace hit mask enums [`MASK`](https://wiki.garrysmod.com/page/Enums/%s)|
+|![image][ref-xfs]:setMask(![image][ref-n])|![image][ref-xfs]|Updates flash sensor trace hit mask enums [`MASK`](https://wiki.garrysmod.com/page/Enums/MASK)|
 |![image][ref-xfs]:setOrigin(![image][ref-v])|![image][ref-xfs]|Updates the flash sensor origin position|
 |![image][ref-xfs]:smpLocal(![image][ref-xxx])|![image][ref-xfs]|Samples the flash sensor and updates the trace result according to attachment entity local axis|
 |![image][ref-xfs]:smpWorld(![image][ref-xxx])|![image][ref-xfs]|Samples the flash sensor and updates the trace result according to the world axis|
