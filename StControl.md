@@ -24,15 +24,15 @@ an instance you can take a [look at the example](https://github.com/dvdvideo1234
 ### Can you show me the methods of the class?
 The description of the API is provided in the table below.
 
-|............Instance.creator............|.Out.|.Description.|
+|ˑˑˑˑˑˑˑˑˑˑˑˑInstance.creatorˑˑˑˑˑˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
 |----------------------------------------|-----|-------------|
-|allStControl(![image][ref-xxx])|![image][ref-n]|Returns the used state control count|
-|maxStControl(![image][ref-xxx])|![image][ref-n]|Returns the upper state control count|
+|maxStControls(![image][ref-xxx])|![image][ref-n]|Returns the upper state control count|
 |newStControl(![image][ref-xxx])|![image][ref-xsc]|Returns state control object with dynamic sampling time|
 |newStControl(![image][ref-n])|![image][ref-xsc]|Returns state control object with static sampling time|
 |noStControl(![image][ref-xxx])|![image][ref-xsc]|Returns invalid state control object|
+|sumStControls(![image][ref-xxx])|![image][ref-n]|Returns the used state control count|
 
-|..............Class.methods.............|.Out.|.Description.|
+|ˑˑˑˑˑˑˑˑˑˑˑˑˑClass.methodsˑˑˑˑˑˑˑˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
 |----------------------------------------|-----|-------------|
 |![image][ref-xsc]:dumpConsole(![image][ref-s])|![image][ref-xsc]|Dumps state control internal parameters into the console|
 |![image][ref-xsc]:getBias(![image][ref-xxx])|![image][ref-n]|Returns state control control bias|
@@ -51,7 +51,7 @@ The description of the API is provided in the table below.
 |![image][ref-xsc]:getGainD(![image][ref-xxx])|![image][ref-n]|Returns state control derivative term gain|
 |![image][ref-xsc]:getGainI(![image][ref-xxx])|![image][ref-n]|Returns state control integral term gain|
 |![image][ref-xsc]:getGainID(![image][ref-xxx])|![image][ref-r]|Returns state control integral term gain and derivative term gain|
-|![image][ref-xsc]:getGainID(![image][ref-xxx])|![image][ref-v]|Returns state control integral term gain and derivative term gain|
+|![image][ref-xsc]:getGainID(![image][ref-xxx])|![image][ref-xv2]|Returns state control integral term gain and derivative term gain|
 |![image][ref-xsc]:getGainP(![image][ref-xxx])|![image][ref-n]|Returns state control proportional term gain|
 |![image][ref-xsc]:getGainPD(![image][ref-xxx])|![image][ref-r]|Returns state control proportional term gain and derivative term gain|
 |![image][ref-xsc]:getGainPD(![image][ref-xxx])|![image][ref-xv2]|Returns state control proportional term gain and derivative term gain|
@@ -142,6 +142,18 @@ The description of the API is provided in the table below.
 |![image][ref-xsc]:setWindup(![image][ref-xv2])|![image][ref-xsc]|Updates state control windup lower bound and windup upper bound|
 |![image][ref-xsc]:setWindupD(![image][ref-n])|![image][ref-xsc]|Updates state control windup lower bound|
 |![image][ref-xsc]:setWindupU(![image][ref-n])|![image][ref-xsc]|Updates state control windup upper bound|
+|![image][ref-xsc]:tuneAH(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Astrom-Hagglund method `(AH)`|
+|![image][ref-xsc]:tuneAutoZN(![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Ziegler-Nichols auto-oscilation method `(ZN)`|
+|![image][ref-xsc]:tuneAutoZN(![image][ref-n],![image][ref-n],![image][ref-s])|![image][ref-xsc]|Tunes the state control using the Ziegler-Nichols auto-oscilation method with overshot option `(ZN)`|
+|![image][ref-xsc]:tuneIAE(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the integral absolute error method `(IAE)`|
+|![image][ref-xsc]:tuneISE(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the integral square error method `(ISE)`|
+|![image][ref-xsc]:tuneITAE(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the integral of time-weighted absolute error method `(ITAE)`|
+|![image][ref-xsc]:tuneOverCHRLR(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Chien-Hrones-Reswick method `(CHR)` load rejection `20%` overshot|
+|![image][ref-xsc]:tuneOverCHRSP(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Chien-Hrones-Reswick method `(CHR)` set point track `20%` overshot|
+|![image][ref-xsc]:tuneProcCC(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Choen-Coon method `(CC)`|
+|![image][ref-xsc]:tuneProcCHRLR(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Chien-Hrones-Reswick method `(CHR)` load rejection|
+|![image][ref-xsc]:tuneProcCHRSP(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Chien-Hrones-Reswick method `(CHR)` set point track|
+|![image][ref-xsc]:tuneProcZN(![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Ziegler-Nichols plant process method `(ZN)`|
 
 [ref-a]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-a.png
 [ref-b]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-b.png
