@@ -25,10 +25,9 @@ a tracer sensor instance you can take a [look at the example](https://github.com
 ### Can you show me the methods of the class?
 The description of the API is provided in the table below.
 
-|.................Instance.creator.................|.Out.|.Description.|
+|ˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑInstance.creatorˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
 |--------------------------------------------------|-----|-------------|
-|allFSensor(![image][ref-xxx])|![image][ref-n]|Returns the used flash sensor count|
-|maxFSensor(![image][ref-xxx])|![image][ref-n]|Returns the upper flash sensor count|
+|maxFSensors(![image][ref-xxx])|![image][ref-n]|Returns the upper flash sensor count|
 |newFSensor(![image][ref-xxx])|![image][ref-xfs]|Returns flash sensor relative to the world by zero origin position, zero direction vector, zero length distance|
 |newFSensor(![image][ref-v])|![image][ref-xfs]|Returns flash sensor relative to the world by origin position, zero direction vector, zero length distance|
 |newFSensor(![image][ref-v],![image][ref-v])|![image][ref-xfs]|Returns flash sensor relative to the world by origin position, direction vector, zero length distance|
@@ -38,8 +37,9 @@ The description of the API is provided in the table below.
 |![image][ref-e]:setFSensor(![image][ref-v])|![image][ref-xfs]|Returns flash sensor local to the entity by origin position, zero direction vector, zero length distance|
 |![image][ref-e]:setFSensor(![image][ref-v],![image][ref-v])|![image][ref-xfs]|Returns flash sensor local to the entity by origin position, direction vector, zero length distance|
 |![image][ref-e]:setFSensor(![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xfs]|Returns flash sensor local to the entity by origin position, direction vector, length distance|
+|sumFSensors(![image][ref-xxx])|![image][ref-n]|Returns the used flash sensor count|
 
-|...................Class.methods..................|.Out.|.Description.|
+|ˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑClass.methodsˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
 |--------------------------------------------------|-----|-------------|
 |![image][ref-xfs]:addEntityHitOnly(![image][ref-e])|![image][ref-xfs]|Adds the entity to the flash sensor internal only hit list|
 |![image][ref-xfs]:addEntityHitSkip(![image][ref-e])|![image][ref-xfs]|Adds the entity to the flash sensor internal ignore hit list|
@@ -92,6 +92,7 @@ The description of the API is provided in the table below.
 |![image][ref-xfs]:isStartSolid(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor sampled trace `StartSolid` flag|
 |![image][ref-xfs]:remEntityHitOnly(![image][ref-e])|![image][ref-xfs]|Removes the entity from the flash sensor internal only hit list|
 |![image][ref-xfs]:remEntityHitSkip(![image][ref-e])|![image][ref-xfs]|Removes the entity from the flash sensor internal ignore hit list|
+|![image][ref-xfs]:remHit(![image][ref-xxx])|![image][ref-xfs]|Removes all the options from the flash sensor internal hit preferences|
 |![image][ref-xfs]:remHit(![image][ref-s])|![image][ref-xfs]|Removes the option from the flash sensor internal hit preferences|
 |![image][ref-xfs]:remHitOnly(![image][ref-s],![image][ref-n])|![image][ref-xfs]|Removes the option from the flash sensor internal only hit list|
 |![image][ref-xfs]:remHitOnly(![image][ref-s],![image][ref-s])|![image][ref-xfs]|Removes the option from the flash sensor internal only hit list|
