@@ -25,8 +25,8 @@ a tracer sensor instance you can take a [look at the example](https://github.com
 ### Can you show me the methods of the class?
 The description of the API is provided in the table below.
 
-|ˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑInstance.creatorˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
-|--------------------------------------------------|-----|-------------|
+|ˑˑˑˑˑˑˑInstance.creatorˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
+|------------------------------|-----|-------------|
 |maxFSensors(![image][ref-xxx])|![image][ref-n]|Returns the upper flash sensor count|
 |newFSensor(![image][ref-xxx])|![image][ref-xfs]|Returns flash sensor relative to the world by zero origin position, zero direction vector, zero length distance|
 |newFSensor(![image][ref-v])|![image][ref-xfs]|Returns flash sensor relative to the world by origin position, zero direction vector, zero length distance|
