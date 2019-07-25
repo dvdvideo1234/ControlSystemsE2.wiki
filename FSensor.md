@@ -98,7 +98,7 @@ The description of the API is provided in the table below.
 |![image][ref-xfs]:remHitOnly(![image][ref-s],![image][ref-s])|![image][ref-xfs]|Removes the option from the flash sensor internal only hit list|
 |![image][ref-xfs]:remHitSkip(![image][ref-s],![image][ref-n])|![image][ref-xfs]|Removes the option from the flash sensor internal ignore hit list|
 |![image][ref-xfs]:remHitSkip(![image][ref-s],![image][ref-s])|![image][ref-xfs]|Removes the option from the flash sensor internal ignore hit list|
-|![image][ref-xfs]:remSelf(![image][ref-xxx])|![image][ref-n]|Returns the flash sensor from the list|
+|![image][ref-xfs]:remSelf(![image][ref-xxx])|![image][ref-n]|Removes the flash sensor from the list|
 |![image][ref-xfs]:setAttachEntity(![image][ref-e])|![image][ref-xfs]|Updates the attachment entity of the flash sensor|
 |![image][ref-xfs]:setCollisionGroup(![image][ref-n])|![image][ref-xfs]|Updates flash sensor trace collision group enums [`COLLISION_GROUP`](https://wiki.garrysmod.com/page/Enums/COLLISION_GROUP)|
 |![image][ref-xfs]:setDirection(![image][ref-v])|![image][ref-xfs]|Updates the flash sensor direction vector|
