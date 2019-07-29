@@ -107,6 +107,7 @@ The description of the API is provided in the table below.
 |![image][ref-xfs]:setMask(![image][ref-n])|![image][ref-xfs]|Updates flash sensor trace hit mask enums [`MASK`](https://wiki.garrysmod.com/page/Enums/MASK)|
 |![image][ref-xfs]:setOrigin(![image][ref-v])|![image][ref-xfs]|Updates the flash sensor origin position|
 |![image][ref-xfs]:smpLocal(![image][ref-xxx])|![image][ref-xfs]|Samples the flash sensor and updates the trace result according to attachment entity local axis|
+|![image][ref-xfs]:smpLocal(![image][ref-e])|![image][ref-xfs]|Samples the flash sensor and updates the trace result according to argument local axis|
 |![image][ref-xfs]:smpWorld(![image][ref-xxx])|![image][ref-xfs]|Samples the flash sensor and updates the trace result according to the world axis|
 
 [ref-a]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-a.png
