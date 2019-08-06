@@ -1,14 +1,14 @@
 ### What is this thing designed for?
-The `FSensor` class consists of fast performing traces object-oriented
+The `FTracer` class consists of fast performing traces object-oriented
 instance that is designed to be `@persist`and initialized in expression
 `first() || dupefinished()`. That way you create the tracer instance once
 and you can use it as many times as you need, without creating a new one.
 
 ### What console variables can be used to setup it
 ```
-wire_expression2_fsensor_skip > Contains trace generator blacklisted methods ( ex. GetSkin/GetModel/IsVehicle )
-wire_expression2_fsensor_only > Contains trace generator whitelisted methods ( ex. GetSkin/GetModel/IsVehicle )
-wire_expression2_fsensor_max > Contains the maximum inctances that can exist on the server ( def. 30 )
+wire_expression2_ftracer_skip > Contains trace generator blacklisted methods ( ex. GetSkin/GetModel/IsVehicle )
+wire_expression2_ftracer_only > Contains trace generator whitelisted methods ( ex. GetSkin/GetModel/IsVehicle )
+wire_expression2_ftracer_max > Contains the maximum inctances that can exist on the server ( def. 30 )
 ```
 
 ### How to create an instance then?
@@ -19,8 +19,8 @@ Remember that negating the trace sensor length will result in negating the trace
 That is used because the trace sensor length must always be positive so the direction is reversed instead.
 
 ### Do you have an example by any chance?
-The internal type of the class is `xfs` and internal expression type `fsensor`, so to create 
-a tracer sensor instance you can take a [look at the example](https://github.com/dvdvideo1234/ControlSystemsE2/blob/master/data/Expression2/e2_code_test_fsensor.txt).
+The internal type of the class is `xft` and internal expression type `ftracer`, so to create 
+a tracer sensor instance you can take a [look at the example](https://github.com/dvdvideo1234/ControlSystemsE2/blob/master/data/Expression2/e2_code_test_ftracer.txt).
 
 ### Can you show me the methods of the class?
 The description of the API is provided in the table below.
