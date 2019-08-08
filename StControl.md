@@ -24,17 +24,12 @@ an instance you can take a [look at the example](https://github.com/dvdvideo1234
 ### Can you show me the methods of the class?
 The description of the API is provided in the table below.
 
-|ˑˑˑˑˑˑˑˑˑˑˑˑInstance.creatorˑˑˑˑˑˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
-|----------------------------------------|-----|-------------|
-|maxStControls(![image][ref-xxx])|![image][ref-n]|Returns the upper state control count|
-|newStControl(![image][ref-xxx])|![image][ref-xsc]|Returns state control object with dynamic sampling time|
-|newStControl(![image][ref-n])|![image][ref-xsc]|Returns state control object with static sampling time|
-|noStControl(![image][ref-xxx])|![image][ref-xsc]|Returns invalid state control object|
-|sumStControls(![image][ref-xxx])|![image][ref-n]|Returns the used state control count|
-
 |ˑˑˑˑˑˑˑˑˑˑˑˑˑClass.methodsˑˑˑˑˑˑˑˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
 |----------------------------------------|-----|-------------|
-|![image][ref-xsc]:dumpConsole(![image][ref-s])|![image][ref-xsc]|Dumps state control internal parameters into the console|
+|![image][ref-xsc]:dumpItem(![image][ref-n])|![image][ref-xsc]|Dumps state control to the chat area by number identifier|
+|![image][ref-xsc]:dumpItem(![image][ref-n],![image][ref-n])|![image][ref-xsc]|Dumps state control by number identifier in the specified area by first argument|
+|![image][ref-xsc]:dumpItem(![image][ref-n],![image][ref-s])|![image][ref-xsc]|Dumps state control by string identifier in the specified area by first argument|
+|![image][ref-xsc]:dumpItem(![image][ref-s])|![image][ref-xsc]|Dumps state control to the chat area by string identifier|
 |![image][ref-xsc]:getBias(![image][ref-xxx])|![image][ref-n]|Returns state control control bias|
 |![image][ref-xsc]:getControl(![image][ref-xxx])|![image][ref-n]|Returns state control automated control signal signal|
 |![image][ref-xsc]:getControlTerm(![image][ref-xxx])|![image][ref-r]|Returns state control automated control term signal|
@@ -153,7 +148,30 @@ The description of the API is provided in the table below.
 |![image][ref-xsc]:tuneProcCC(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Choen-Coon method `(CC)`|
 |![image][ref-xsc]:tuneProcCHRLR(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Chien-Hrones-Reswick method `(CHR)` load rejection|
 |![image][ref-xsc]:tuneProcCHRSP(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Chien-Hrones-Reswick method `(CHR)` set point track|
-|![image][ref-xsc]:tuneProcZN(![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Ziegler-Nichols plant process method `(ZN)`|
+|![image][ref-xsc]:tuneProcZN(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Ziegler-Nichols plant process method `(ZN)`|
+
+|Icon|Description|
+|---|---|
+|![image][ref-a]|[`Angle`](https://en.wikipedia.org/wiki/Euler_angles) class|
+|![image][ref-b]|[`Bone`](https://github.com/wiremod/wire/wiki/Expression-2#Bone) class|
+|![image][ref-c]|[`Complex`](https://en.wikipedia.org/wiki/Complex_number) number|
+|![image][ref-e]|[`Entity`](https://en.wikipedia.org/wiki/Entity) class|
+|![image][ref-xm2]|[`Matrix`](https://en.wikipedia.org/wiki/Matrix_(mathematics)) 2x2|
+|![image][ref-m]|[`Matrix`](https://en.wikipedia.org/wiki/Matrix_(mathematics)) 3x3|
+|![image][ref-xm4]|[`Matrix`](https://en.wikipedia.org/wiki/Matrix_(mathematics)) 4x4|
+|![image][ref-n]|[`Number`](https://en.wikipedia.org/wiki/Number)|
+|![image][ref-q]|[`Quaternion`](https://en.wikipedia.org/wiki/Quaternion)|
+|![image][ref-r]|[`Array`](https://en.wikipedia.org/wiki/Array_data_structure)|
+|![image][ref-s]|[`String`](https://en.wikipedia.org/wiki/String_(computer_science)) class|
+|![image][ref-t]|[`Table`](https://github.com/wiremod/wire/wiki/Expression-2#Table)|
+|![image][ref-xv2]|[`Vector`](https://en.wikipedia.org/wiki/Euclidean_vector) 2D class|
+|![image][ref-v]|[`Vector`](https://en.wikipedia.org/wiki/Euclidean_vector) 3D class|
+|![image][ref-xv4]|[`Vactor`](https://en.wikipedia.org/wiki/4D_vector) 4D class|
+|![image][ref-xrd]|[`Ranger data`](https://github.com/wiremod/wire/wiki/Expression-2#BuiltIn_Ranger) class|
+|![image][ref-xwl]|[`Wire link`](https://github.com/wiremod/wire/wiki/Expression-2#Wirelink) class|
+|![image][ref-xft]|[`Flash tracer`](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/FTracer) class|
+|![image][ref-xsc]|[`State controller`](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/StControl) class|
+|![image][ref-xxx]|[`Void`](https://en.wikipedia.org/wiki/Void_type) data type|
 
 [ref-a]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-a.png
 [ref-b]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-b.png
@@ -172,6 +190,6 @@ The description of the API is provided in the table below.
 [ref-xv4]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xv4.png
 [ref-xrd]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xrd.png
 [ref-xwl]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xwl.png
-[ref-xfs]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xfs.png
+[ref-xft]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xft.png
 [ref-xsc]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xsc.png
 [ref-xxx]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xxx.png
