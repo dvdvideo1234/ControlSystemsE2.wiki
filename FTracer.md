@@ -27,7 +27,6 @@ The description of the API is provided in the table below.
 
 |ˑˑˑˑˑˑˑInstance.creatorˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
 |------------------------------|-----|-------------|
-|maxFTracers(![image][ref-xxx])|![image][ref-n]|Returns the upper flash tracer count|
 |newFTracer(![image][ref-xxx])|![image][ref-xft]|Returns flash tracer relative to the world by zero origin position, zero direction vector, zero length distance|
 |newFTracer(![image][ref-n])|![image][ref-xft]|Returns flash tracer relative to the world by length distance, direction vector, zero length distance|
 |newFTracer(![image][ref-v])|![image][ref-xft]|Returns flash tracer relative to the world by origin position, zero direction vector, zero length distance|
@@ -41,7 +40,6 @@ The description of the API is provided in the table below.
 |![image][ref-e]:setFTracer(![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash tracer relative to the entity by origin position, direction vector from up, length distance|
 |![image][ref-e]:setFTracer(![image][ref-v],![image][ref-v])|![image][ref-xft]|Returns flash tracer local to the entity by origin position, direction vector, length distance from direction vector|
 |![image][ref-e]:setFTracer(![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash tracer local to the entity by origin position, direction vector, length distance|
-|sumFTracers(![image][ref-xxx])|![image][ref-n]|Returns the used flash tracer count|
 
 |ˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑClass.methodsˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
 |--------------------------------------------------|-----|-------------|
@@ -100,6 +98,7 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:isHitWorld(![image][ref-xxx])|![image][ref-n]|Returns the flash tracer [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) ``HitWorld`` flag|
 |![image][ref-xft]:isIgnoreWorld(![image][ref-xxx])|![image][ref-n]|Returns the flash tracer trace ``IgnoreWorld`` flag|
 |![image][ref-xft]:isStartSolid(![image][ref-xxx])|![image][ref-n]|Returns the flash tracer [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) ``StartSolid`` flag|
+|maxFTracers(![image][ref-xxx])|![image][ref-n]|Returns the upper flash tracer count|
 |![image][ref-xft]:remAttachEntity(![image][ref-xxx])|![image][ref-xft]|Removes the attachment entity of the ..xtp..|
 |![image][ref-xft]:remEntityHitOnly(![image][ref-e])|![image][ref-xft]|Removes the entity from the flash tracer internal only hit list|
 |![image][ref-xft]:remEntityHitSkip(![image][ref-e])|![image][ref-xft]|Removes the entity from the flash tracer internal ignore hit list|
@@ -121,29 +120,7 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:smpLocal(![image][ref-e])|![image][ref-xft]|Samples the flash tracer and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) according to argument entity|
 |![image][ref-xft]:smpLocal(![image][ref-v],![image][ref-a])|![image][ref-xft]|Samples the flash tracer and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) according to argument position and angle|
 |![image][ref-xft]:smpWorld(![image][ref-xxx])|![image][ref-xft]|Samples the flash tracer and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) according to the world axis|
-
-|Icon|Description|
-|---|---|
-|![image][ref-a]|[`Angle`](https://en.wikipedia.org/wiki/Euler_angles) class|
-|![image][ref-b]|[`Bone`](https://github.com/wiremod/wire/wiki/Expression-2#Bone) class|
-|![image][ref-c]|[`Complex`](https://en.wikipedia.org/wiki/Complex_number) number|
-|![image][ref-e]|[`Entity`](https://en.wikipedia.org/wiki/Entity) class|
-|![image][ref-xm2]|[`Matrix`](https://en.wikipedia.org/wiki/Matrix_(mathematics)) 2x2|
-|![image][ref-m]|[`Matrix`](https://en.wikipedia.org/wiki/Matrix_(mathematics)) 3x3|
-|![image][ref-xm4]|[`Matrix`](https://en.wikipedia.org/wiki/Matrix_(mathematics)) 4x4|
-|![image][ref-n]|[`Number`](https://en.wikipedia.org/wiki/Number)|
-|![image][ref-q]|[`Quaternion`](https://en.wikipedia.org/wiki/Quaternion)|
-|![image][ref-r]|[`Array`](https://en.wikipedia.org/wiki/Array_data_structure)|
-|![image][ref-s]|[`String`](https://en.wikipedia.org/wiki/String_(computer_science)) class|
-|![image][ref-t]|[`Table`](https://github.com/wiremod/wire/wiki/Expression-2#Table)|
-|![image][ref-xv2]|[`Vector`](https://en.wikipedia.org/wiki/Euclidean_vector) 2D class|
-|![image][ref-v]|[`Vector`](https://en.wikipedia.org/wiki/Euclidean_vector) 3D class|
-|![image][ref-xv4]|[`Vactor`](https://en.wikipedia.org/wiki/4D_vector) 4D class|
-|![image][ref-xrd]|[`Ranger data`](https://github.com/wiremod/wire/wiki/Expression-2#BuiltIn_Ranger) class|
-|![image][ref-xwl]|[`Wire link`](https://github.com/wiremod/wire/wiki/Expression-2#Wirelink) class|
-|![image][ref-xft]|[`Flash tracer`](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/FTracer) class|
-|![image][ref-xsc]|[`State controller`](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/StControl) class|
-|![image][ref-xxx]|[`Void`](https://en.wikipedia.org/wiki/Void_type) data type|
+|sumFTracers(![image][ref-xxx])|![image][ref-n]|Returns the used flash tracer count|
 
 [ref-a]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-a.png
 [ref-b]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-b.png
@@ -165,3 +142,4 @@ The description of the API is provided in the table below.
 [ref-xft]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xft.png
 [ref-xsc]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xsc.png
 [ref-xxx]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xxx.png
+
