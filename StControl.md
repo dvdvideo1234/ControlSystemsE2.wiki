@@ -26,11 +26,9 @@ The description of the API is provided in the table below.
 
 |ˑˑˑˑˑˑˑˑˑˑˑˑInstance.creatorˑˑˑˑˑˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
 |----------------------------------------|-----|-------------|
-|maxStControls(![image][ref-xxx])|![image][ref-n]|Returns the upper state control count|
 |newStControl(![image][ref-xxx])|![image][ref-xsc]|Returns state control object with dynamic sampling time|
 |newStControl(![image][ref-n])|![image][ref-xsc]|Returns state control object with static sampling time|
 |noStControl(![image][ref-xxx])|![image][ref-xsc]|Returns invalid state control object|
-|sumStControls(![image][ref-xxx])|![image][ref-n]|Returns the used state control count|
 
 |ˑˑˑˑˑˑˑˑˑˑˑˑˑClass.methodsˑˑˑˑˑˑˑˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
 |----------------------------------------|-----|-------------|
@@ -88,6 +86,7 @@ The description of the API is provided in the table below.
 |![image][ref-xsc]:isIntegrating(![image][ref-xxx])|![image][ref-n]|Checks integral enabled flag|
 |![image][ref-xsc]:isInverted(![image][ref-xxx])|![image][ref-n]|Checks state control inverted feedback flag of the reference and setpoint|
 |![image][ref-xsc]:isManual(![image][ref-xxx])|![image][ref-n]|Checks state control manual control flag|
+|maxStControls(![image][ref-xxx])|![image][ref-n]|Returns the upper state control count|
 |![image][ref-xsc]:remGain(![image][ref-xxx])|![image][ref-xsc]|Removes state control proportional term gain, integral term gain and derivative term gain|
 |![image][ref-xsc]:remGainD(![image][ref-xxx])|![image][ref-xsc]|Removes state control derivative term gain|
 |![image][ref-xsc]:remGainI(![image][ref-xxx])|![image][ref-xsc]|Removes state control integral term gain|
@@ -145,6 +144,7 @@ The description of the API is provided in the table below.
 |![image][ref-xsc]:setWindup(![image][ref-xv2])|![image][ref-xsc]|Updates state control windup lower bound and windup upper bound|
 |![image][ref-xsc]:setWindupD(![image][ref-n])|![image][ref-xsc]|Updates state control windup lower bound|
 |![image][ref-xsc]:setWindupU(![image][ref-n])|![image][ref-xsc]|Updates state control windup upper bound|
+|sumStControls(![image][ref-xxx])|![image][ref-n]|Returns the used state control count|
 |![image][ref-xsc]:tuneAH(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Astrom-Hagglund method `(AH)`|
 |![image][ref-xsc]:tuneAutoZN(![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Ziegler-Nichols auto-oscilation method `(ZN)`|
 |![image][ref-xsc]:tuneAutoZN(![image][ref-n],![image][ref-n],![image][ref-s])|![image][ref-xsc]|Tunes the state control using the Ziegler-Nichols auto-oscilation method with overshot option `(ZN)`|
