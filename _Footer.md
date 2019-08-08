@@ -1,1 +1,1 @@
-### Do not edit the description API table manually. It automatically generated and it will be overwrittent in the next API update.
+### Do not edit the description API tables manually! They are automatically generated and will be overwritten in the next API update. If you want to edit the description table, raise an issue, so I can take a look at the function it describes!
