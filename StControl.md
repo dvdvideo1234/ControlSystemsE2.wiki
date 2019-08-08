@@ -25,14 +25,14 @@ an instance you can take a [look at the example](https://github.com/dvdvideo1234
 ### Can you show me the methods of the class?
 The description of the API is provided in the table below.
 
-|ˑˑˑˑˑˑˑˑˑˑˑˑInstance.creatorˑˑˑˑˑˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
-|----------------------------------------|-----|-------------|
+|ˑˑInstance.creatorˑˑ|ˑOutˑ|ˑDescriptionˑ|
+|--------------------|-----|-------------|
 |`newStControl`(![image][ref-xxx])|![image][ref-xsc]|Returns state control object with dynamic sampling time|
 |`newStControl`(![image][ref-n])|![image][ref-xsc]|Returns state control object with static sampling time|
 |`noStControl`(![image][ref-xxx])|![image][ref-xsc]|Returns invalid state control object|
 
-|ˑˑˑˑˑˑˑˑˑˑˑˑˑClass.methodsˑˑˑˑˑˑˑˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
-|----------------------------------------|-----|-------------|
+|ˑˑˑˑˑˑˑˑˑˑˑClass.methodsˑˑˑˑˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
+|-----------------------------------|-----|-------------|
 |![image][ref-xsc]:`dumpItem`(![image][ref-n])|![image][ref-xsc]|Dumps state control to the chat area by number identifier|
 |![image][ref-xsc]:`dumpItem`(![image][ref-s])|![image][ref-xsc]|Dumps state control to the chat area by string identifier|
 |![image][ref-xsc]:`dumpItem`(![image][ref-s],![image][ref-n])|![image][ref-xsc]|Dumps state control by number identifier in the specified area by first argument|
@@ -179,4 +179,3 @@ The description of the API is provided in the table below.
 [ref-xft]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xft.png
 [ref-xsc]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xsc.png
 [ref-xxx]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xxx.png
-
