@@ -9,6 +9,7 @@ and you can use it as many times as you need, without creating a new one.
 wire_expression2_ftracer_skip > Contains trace generator blacklisted methods ( ex. GetSkin/GetModel/IsVehicle )
 wire_expression2_ftracer_only > Contains trace generator whitelisted methods ( ex. GetSkin/GetModel/IsVehicle )
 wire_expression2_ftracer_max > Contains the maximum inctances that can exist on the server ( def. 30 )
+wire_expression2_ftracer_enst > Contains flag that enables status output messages
 ```
 
 ### How to create an instance then?
