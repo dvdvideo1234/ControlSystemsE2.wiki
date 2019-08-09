@@ -44,8 +44,8 @@ The description of the API is provided in the table below.
 
 |ˑˑˑˑˑˑˑˑˑˑˑClass.methodsˑˑˑˑˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
 |-----------------------------------|-----|-------------|
-|![image][ref-xft]:`addEntityHitOnly`(![image][ref-e])|![image][ref-xft]|Adds the entity to the flash tracer internal only hit list|
-|![image][ref-xft]:`addEntityHitSkip`(![image][ref-e])|![image][ref-xft]|Adds the entity to the flash tracer internal ignore hit list|
+|![image][ref-xft]:`addEntHitOnly`(![image][ref-e])|![image][ref-xft]|Adds the entity to the flash tracer internal only hit list|
+|![image][ref-xft]:`addEntHitSkip`(![image][ref-e])|![image][ref-xft]|Adds the entity to the flash tracer internal ignore hit list|
 |![image][ref-xft]:`addHitOnly`(![image][ref-s],![image][ref-n])|![image][ref-xft]|Adds the option to the flash tracer internal hit only list|
 |![image][ref-xft]:`addHitOnly`(![image][ref-s],![image][ref-s])|![image][ref-xft]|Adds the option to the flash tracer internal hit only list|
 |![image][ref-xft]:`addHitSkip`(![image][ref-s],![image][ref-n])|![image][ref-xft]|Adds the option to the flash tracer internal ignore hit list|
@@ -54,14 +54,15 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`dumpItem`(![image][ref-s])|![image][ref-xft]|Dumps the flash tracer to the chat area by string identifier|
 |![image][ref-xft]:`dumpItem`(![image][ref-s],![image][ref-n])|![image][ref-xft]|Dumps the flash tracer by number identifier in the specified area by first argument|
 |![image][ref-xft]:`dumpItem`(![image][ref-s],![image][ref-s])|![image][ref-xft]|Dumps the flash tracer by string identifier in the specified area by first argument|
-|![image][ref-xft]:`getAttachEntity`(![image][ref-xxx])|![image][ref-e]|Returns the attachment entity of the ..xtp..|
-|![image][ref-xft]:`getCollisionGroup`(![image][ref-xxx])|![image][ref-n]|Returns flash tracer trace collision group enums [`COLLISION_GROUP`](https://wiki.garrysmod.com/page/Enums/COLLISION_GROUP)|
+|![image][ref-xft]:`getBase`(![image][ref-xxx])|![image][ref-e]|Returns the base attachment entity of the flash tracer|
+|![image][ref-xft]:`getBone`(![image][ref-xxx])|![image][ref-n]|Returns the flash tracer [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) ``PhysicsBone`` `ID` number|
+|![image][ref-xft]:`getCollideGroup`(![image][ref-xxx])|![image][ref-n]|Returns flash tracer trace collision group enums [`COLLISION_GROUP`](https://wiki.garrysmod.com/page/Enums/COLLISION_GROUP)|
 |![image][ref-xft]:`getCopy`(![image][ref-xxx])|![image][ref-xft]|Returns flash tracer copy instance of the current object|
 |![image][ref-xft]:`getDir`(![image][ref-xxx])|![image][ref-v]|Returns flash tracer direction vector|
-|![image][ref-xft]:`getDirLocal`(![image][ref-xxx])|![image][ref-v]|Returns flash tracer world direction vector converted to attachment entity local axis|
+|![image][ref-xft]:`getDirLocal`(![image][ref-xxx])|![image][ref-v]|Returns flash tracer world direction vector converted to base attachment entity local axis|
 |![image][ref-xft]:`getDirLocal`(![image][ref-a])|![image][ref-v]|Returns flash tracer world direction vector converted to angle local axis|
 |![image][ref-xft]:`getDirLocal`(![image][ref-e])|![image][ref-v]|Returns flash tracer world direction vector converted to entity local axis|
-|![image][ref-xft]:`getDirWorld`(![image][ref-xxx])|![image][ref-v]|Returns flash tracer local direction vector converted to attachment entity world axis|
+|![image][ref-xft]:`getDirWorld`(![image][ref-xxx])|![image][ref-v]|Returns flash tracer local direction vector converted to base attachment entity world axis|
 |![image][ref-xft]:`getDirWorld`(![image][ref-a])|![image][ref-v]|Returns flash tracer local direction vector converted to angle world axis|
 |![image][ref-xft]:`getDirWorld`(![image][ref-e])|![image][ref-v]|Returns flash tracer local direction vector converted to entity world axis|
 |![image][ref-xft]:`getEntity`(![image][ref-xxx])|![image][ref-e]|Returns the flash tracer [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `Entity` entity|
@@ -78,19 +79,18 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`getMask`(![image][ref-xxx])|![image][ref-n]|Returns flash tracer trace hit mask enums [`MASK`](https://wiki.garrysmod.com/page/Enums/MASK)|
 |![image][ref-xft]:`getMatType`(![image][ref-xxx])|![image][ref-n]|Returns the flash tracer [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) ``MatType`` material type number|
 |![image][ref-xft]:`getNormal`(![image][ref-xxx])|![image][ref-v]|Returns the flash tracer [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `Normal` aim vector|
-|![image][ref-xft]:`getPhysicsBone`(![image][ref-xxx])|![image][ref-n]|Returns the flash tracer [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) ``PhysicsBone`` `ID` number|
 |![image][ref-xft]:`getPos`(![image][ref-xxx])|![image][ref-v]|Returns flash tracer origin position|
-|![image][ref-xft]:`getPosLocal`(![image][ref-xxx])|![image][ref-v]|Returns flash tracer world origin position converted to attachment entity local axis|
+|![image][ref-xft]:`getPosLocal`(![image][ref-xxx])|![image][ref-v]|Returns flash tracer world origin position converted to base attachment entity local axis|
 |![image][ref-xft]:`getPosLocal`(![image][ref-e])|![image][ref-v]|Returns flash tracer world origin position converted to entity local axis|
 |![image][ref-xft]:`getPosLocal`(![image][ref-v],![image][ref-a])|![image][ref-v]|Returns flash tracer world origin position converted to position/angle local axis|
-|![image][ref-xft]:`getPosWorld`(![image][ref-xxx])|![image][ref-v]|Returns flash tracer local origin position converted to attachment entity world axis|
+|![image][ref-xft]:`getPosWorld`(![image][ref-xxx])|![image][ref-v]|Returns flash tracer local origin position converted to base attachment entity world axis|
 |![image][ref-xft]:`getPosWorld`(![image][ref-e])|![image][ref-v]|Returns flash tracer local origin position converted to entity world axis|
 |![image][ref-xft]:`getPosWorld`(![image][ref-v],![image][ref-a])|![image][ref-v]|Returns flash tracer local origin position converted to position/angle world axis|
 |![image][ref-xft]:`getStart`(![image][ref-xxx])|![image][ref-v]|Returns flash tracer trace start poisition sent to [`trace-line`](https://wiki.garrysmod.com/page/util/TraceLine)|
 |![image][ref-xft]:`getStartPos`(![image][ref-xxx])|![image][ref-v]|Returns the flash tracer [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) ``StartPos`` vector|
 |![image][ref-xft]:`getStop`(![image][ref-xxx])|![image][ref-v]|Returns flash tracer trace stop poisition sent to [`trace-line`](https://wiki.garrysmod.com/page/util/TraceLine)|
-|![image][ref-xft]:`getSurfaceProps`(![image][ref-xxx])|![image][ref-n]|Returns the flash tracer [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) ``SurfaceProps`` `ID` type number|
-|![image][ref-xft]:`getSurfacePropsName`(![image][ref-xxx])|![image][ref-s]|Returns the flash tracer [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) ``SurfaceProps`` `ID` type name string|
+|![image][ref-xft]:`getSurfPropsID`(![image][ref-xxx])|![image][ref-n]|Returns the flash tracer [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) ``SurfaceProps`` `ID` type number|
+|![image][ref-xft]:`getSurfPropsName`(![image][ref-xxx])|![image][ref-s]|Returns the flash tracer [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) ``SurfaceProps`` `ID` type name string|
 |![image][ref-xft]:`isAllSolid`(![image][ref-xxx])|![image][ref-n]|Returns the flash tracer [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) ``AllSolid`` flag|
 |![image][ref-xft]:`isHit`(![image][ref-xxx])|![image][ref-n]|Returns the flash tracer [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `Hit` flag|
 |![image][ref-xft]:`isHitNoDraw`(![image][ref-xxx])|![image][ref-n]|Returns the flash tracer [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) ``HitNoDraw`` flag|
@@ -99,9 +99,9 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`isHitWorld`(![image][ref-xxx])|![image][ref-n]|Returns the flash tracer [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) ``HitWorld`` flag|
 |![image][ref-xft]:`isIgnoreWorld`(![image][ref-xxx])|![image][ref-n]|Returns the flash tracer trace ``IgnoreWorld`` flag|
 |![image][ref-xft]:`isStartSolid`(![image][ref-xxx])|![image][ref-n]|Returns the flash tracer [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) ``StartSolid`` flag|
-|![image][ref-xft]:`remAttachEntity`(![image][ref-xxx])|![image][ref-xft]|Removes the attachment entity of the ..xtp..|
-|![image][ref-xft]:`remEntityHitOnly`(![image][ref-e])|![image][ref-xft]|Removes the entity from the flash tracer internal only hit list|
-|![image][ref-xft]:`remEntityHitSkip`(![image][ref-e])|![image][ref-xft]|Removes the entity from the flash tracer internal ignore hit list|
+|![image][ref-xft]:`remBase`(![image][ref-xxx])|![image][ref-xft]|Removes the base attachment entity of the flash tracer|
+|![image][ref-xft]:`remEntHitOnly`(![image][ref-e])|![image][ref-xft]|Removes the entity from the flash tracer internal only hit list|
+|![image][ref-xft]:`remEntHitSkip`(![image][ref-e])|![image][ref-xft]|Removes the entity from the flash tracer internal ignore hit list|
 |![image][ref-xft]:`remHit`(![image][ref-xxx])|![image][ref-xft]|Removes all the options from the flash tracer internal hit preferences|
 |![image][ref-xft]:`remHit`(![image][ref-s])|![image][ref-xft]|Removes the option from the flash tracer internal hit preferences|
 |![image][ref-xft]:`remHitOnly`(![image][ref-s],![image][ref-n])|![image][ref-xft]|Removes the option from the flash tracer internal only hit list|
@@ -109,17 +109,27 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`remHitSkip`(![image][ref-s],![image][ref-n])|![image][ref-xft]|Removes the option from the flash tracer internal ignore hit list|
 |![image][ref-xft]:`remHitSkip`(![image][ref-s],![image][ref-s])|![image][ref-xft]|Removes the option from the flash tracer internal ignore hit list|
 |![image][ref-xft]:`remSelf`(![image][ref-xxx])|![image][ref-n]|Removes the flash tracer from the list|
-|![image][ref-xft]:`setAttachEntity`(![image][ref-e])|![image][ref-xft]|Updates the attachment entity of the ..xtp..|
-|![image][ref-xft]:`setCollisionGroup`(![image][ref-n])|![image][ref-xft]|Updates flash tracer trace collision group enums [`COLLISION_GROUP`](https://wiki.garrysmod.com/page/Enums/COLLISION_GROUP)|
+|![image][ref-xft]:`setBase`(![image][ref-e])|![image][ref-xft]|Updates the base attachment entity of the flash tracer|
+|![image][ref-xft]:`setCollideGroup`(![image][ref-n])|![image][ref-xft]|Updates flash tracer trace collision group enums [`COLLISION_GROUP`](https://wiki.garrysmod.com/page/Enums/COLLISION_GROUP)|
 |![image][ref-xft]:`setDir`(![image][ref-v])|![image][ref-xft]|Updates the flash tracer direction vector|
 |![image][ref-xft]:`setIsIgnoreWorld`(![image][ref-n])|![image][ref-xft]|Updates the flash tracer trace ``IgnoreWorld`` flag|
 |![image][ref-xft]:`setLen`(![image][ref-n])|![image][ref-xft]|Updates flash tracer length distance|
 |![image][ref-xft]:`setMask`(![image][ref-n])|![image][ref-xft]|Updates flash tracer trace hit mask enums [`MASK`](https://wiki.garrysmod.com/page/Enums/MASK)|
 |![image][ref-xft]:`setPos`(![image][ref-v])|![image][ref-xft]|Updates the flash tracer origin position|
-|![image][ref-xft]:`smpLocal`(![image][ref-xxx])|![image][ref-xft]|Samples the flash tracer and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) according to attachment entity local axis|
-|![image][ref-xft]:`smpLocal`(![image][ref-e])|![image][ref-xft]|Samples the flash tracer and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) according to argument entity|
-|![image][ref-xft]:`smpLocal`(![image][ref-v],![image][ref-a])|![image][ref-xft]|Samples the flash tracer and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) according to argument position and angle|
-|![image][ref-xft]:`smpWorld`(![image][ref-xxx])|![image][ref-xft]|Samples the flash tracer and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) according to the world axis|
+|![image][ref-xft]:`smpLocal`(![image][ref-xxx])|![image][ref-xft]|Samples the flash tracer and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by base attachment entity local axis|
+|![image][ref-xft]:`smpLocal`(![image][ref-a])|![image][ref-xft]|Samples the flash tracer and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by [base position `|` argument angle]|
+|![image][ref-xft]:`smpLocal`(![image][ref-e])|![image][ref-xft]|Samples the flash tracer and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by entity position and forward vectors|
+|![image][ref-xft]:`smpLocal`(![image][ref-e],![image][ref-a])|![image][ref-xft]|Samples the flash tracer and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by argument [entity position `|` angle]|
+|![image][ref-xft]:`smpLocal`(![image][ref-e],![image][ref-v])|![image][ref-xft]|Samples the flash tracer and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by argument [position `|` entity angle]|
+|![image][ref-xft]:`smpLocal`(![image][ref-v])|![image][ref-xft]|Samples the flash tracer and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by [argument position `|` base angle]|
+|![image][ref-xft]:`smpLocal`(![image][ref-v],![image][ref-a])|![image][ref-xft]|Samples the flash tracer and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by argument [position `|` angle]|
+|![image][ref-xft]:`smpWorld`(![image][ref-xxx])|![image][ref-xft]|Samples the flash tracer and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by the world axis|
+|![image][ref-xft]:`smpWorld`(![image][ref-a])|![image][ref-xft]|Samples the flash tracer and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by entity position and angle forward|
+|![image][ref-xft]:`smpWorld`(![image][ref-e])|![image][ref-xft]|Samples the flash tracer and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by entity position and forward vectors|
+|![image][ref-xft]:`smpWorld`(![image][ref-e],![image][ref-a])|![image][ref-xft]|Samples the flash tracer and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by argument [entity position `|` angle]|
+|![image][ref-xft]:`smpWorld`(![image][ref-e],![image][ref-v])|![image][ref-xft]|Samples the flash tracer and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by argument [position `|` entity angle]|
+|![image][ref-xft]:`smpWorld`(![image][ref-v])|![image][ref-xft]|Samples the flash tracer and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by position vector and entity forward|
+|![image][ref-xft]:`smpWorld`(![image][ref-v],![image][ref-a])|![image][ref-xft]|Samples the flash tracer and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by argument [position `|` angle]|
 
 |ˑGeneral.functionsˑˑ|ˑOutˑ|ˑDescriptionˑ|
 |--------------------|-----|-------------|
