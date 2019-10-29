@@ -1,5 +1,5 @@
 ### What is this thing designed for?
-The `FTracer` class consists of fast performing traces object-oriented
+The `FTrace` class consists of fast performing traces object-oriented
 instance that is designed to be `@persist`and initialized in expression
 `first() || dupefinished()`. That way you create the tracer instance once
 and you can use it as many times as you need, without creating a new one.
@@ -28,19 +28,19 @@ The description of the API is provided in the table below.
 
 |ˑˑˑˑˑˑˑInstance.creatorˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
 |------------------------------|-----|-------------|
-|`newFTracer`(![image][ref-xxx])|![image][ref-xft]|Returns flash tracer relative to the world by zero origin position, zero direction vector, zero length distance|
-|`newFTracer`(![image][ref-n])|![image][ref-xft]|Returns flash tracer relative to the world by length distance, direction vector, zero length distance|
-|`newFTracer`(![image][ref-v])|![image][ref-xft]|Returns flash tracer relative to the world by origin position, zero direction vector, zero length distance|
-|`newFTracer`(![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash tracer relative to the world by origin position, direction vector from up, length distance|
-|`newFTracer`(![image][ref-v],![image][ref-v])|![image][ref-xft]|Returns flash tracer relative to the world by origin position, direction vector, length distance from direction vector|
-|`newFTracer`(![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash tracer relative to the world by origin position, direction vector, length distance|
-|`noFTracer`(![image][ref-xxx])|![image][ref-xft]|Returns invalid flash tracer object|
-|![image][ref-e]:`setFTracer`(![image][ref-xxx])|![image][ref-xft]|Returns flash tracer local to the entity by zero origin position, zero direction vector, zero length distance|
-|![image][ref-e]:`setFTracer`(![image][ref-n])|![image][ref-xft]|Returns flash tracer relative to the entity by length distance, direction vector, zero length distance|
-|![image][ref-e]:`setFTracer`(![image][ref-v])|![image][ref-xft]|Returns flash tracer local to the entity by origin position, zero direction vector, zero length distance|
-|![image][ref-e]:`setFTracer`(![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash tracer relative to the entity by origin position, direction vector from up, length distance|
-|![image][ref-e]:`setFTracer`(![image][ref-v],![image][ref-v])|![image][ref-xft]|Returns flash tracer local to the entity by origin position, direction vector, length distance from direction vector|
-|![image][ref-e]:`setFTracer`(![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash tracer local to the entity by origin position, direction vector, length distance|
+|`newFTrace`(![image][ref-xxx])|![image][ref-xft]|Returns flash tracer relative to the world by zero origin position, zero direction vector, zero length distance|
+|`newFTrace`(![image][ref-n])|![image][ref-xft]|Returns flash tracer relative to the world by length distance, direction vector, zero length distance|
+|`newFTrace`(![image][ref-v])|![image][ref-xft]|Returns flash tracer relative to the world by origin position, zero direction vector, zero length distance|
+|`newFTrace`(![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash tracer relative to the world by origin position, direction vector from up, length distance|
+|`newFTrace`(![image][ref-v],![image][ref-v])|![image][ref-xft]|Returns flash tracer relative to the world by origin position, direction vector, length distance from direction vector|
+|`newFTrace`(![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash tracer relative to the world by origin position, direction vector, length distance|
+|`noFTrace`(![image][ref-xxx])|![image][ref-xft]|Returns invalid flash tracer object|
+|![image][ref-e]:`setFTrace`(![image][ref-xxx])|![image][ref-xft]|Returns flash tracer local to the entity by zero origin position, zero direction vector, zero length distance|
+|![image][ref-e]:`setFTrace`(![image][ref-n])|![image][ref-xft]|Returns flash tracer relative to the entity by length distance, direction vector, zero length distance|
+|![image][ref-e]:`setFTrace`(![image][ref-v])|![image][ref-xft]|Returns flash tracer local to the entity by origin position, zero direction vector, zero length distance|
+|![image][ref-e]:`setFTrace`(![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash tracer relative to the entity by origin position, direction vector from up, length distance|
+|![image][ref-e]:`setFTrace`(![image][ref-v],![image][ref-v])|![image][ref-xft]|Returns flash tracer local to the entity by origin position, direction vector, length distance from direction vector|
+|![image][ref-e]:`setFTrace`(![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash tracer local to the entity by origin position, direction vector, length distance|
 
 |ˑˑˑˑˑˑˑˑˑˑˑClass.methodsˑˑˑˑˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
 |-----------------------------------|-----|-------------|
@@ -133,8 +133,8 @@ The description of the API is provided in the table below.
 
 |ˑGeneral.functionsˑˑ|ˑOutˑ|ˑDescriptionˑ|
 |--------------------|-----|-------------|
-|`maxFTracers`(![image][ref-xxx])|![image][ref-n]|Returns the upper flash tracer count|
-|`sumFTracers`(![image][ref-xxx])|![image][ref-n]|Returns the used flash tracer count|
+|`maxFTraces`(![image][ref-xxx])|![image][ref-n]|Returns the upper flash tracer count|
+|`sumFTraces`(![image][ref-xxx])|![image][ref-n]|Returns the used flash tracer count|
 
 [ref-a]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-a.png
 [ref-b]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-b.png
