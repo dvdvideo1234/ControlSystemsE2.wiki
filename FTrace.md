@@ -99,6 +99,10 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`isHitWorld`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `HitWorld` flag|
 |![image][ref-xft]:`isIgnoreWorld`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace trace `IgnoreWorld` flag|
 |![image][ref-xft]:`isStartSolid`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `StartSolid` flag|
+|![image][ref-xft]:`rayNudge`(![image][ref-xxx])|![image][ref-xft]|Nudges the flash trace ray with its own direction and magniture|
+|![image][ref-xft]:`rayNudge`(![image][ref-n])|![image][ref-xft]|Nudges the flash trace ray with its own direction and argument magnitude length|
+|![image][ref-xft]:`rayNudge`(![image][ref-v])|![image][ref-xft]|Nudges the flash trace ray with argument displacement vector|
+|![image][ref-xft]:`rayNudge`(![image][ref-v],![image][ref-n])|![image][ref-xft]|Nudges the flash trace ray with argument [direction vector `|` magnitude length]|
 |![image][ref-xft]:`remBase`(![image][ref-xxx])|![image][ref-xft]|Removes the base attachment entity of the flash trace|
 |![image][ref-xft]:`remEntHitOnly`(![image][ref-e])|![image][ref-xft]|Removes the entity from the flash trace internal only hit list|
 |![image][ref-xft]:`remEntHitSkip`(![image][ref-e])|![image][ref-xft]|Removes the entity from the flash trace internal ignore hit list|
