@@ -45,6 +45,7 @@ The description of the API is provided in the table below.
 |![image][ref-xsc]:`getControlTermI`(![image][ref-xxx])|![image][ref-n]|Returns state control integral automated control term signal|
 |![image][ref-xsc]:`getControlTermP`(![image][ref-xxx])|![image][ref-n]|Returns state control proportional automated control term signal|
 |![image][ref-xsc]:`getCopy`(![image][ref-xxx])|![image][ref-xsc]|Returns state control object copy instance|
+|![image][ref-xsc]:`getCopy`(![image][ref-n])|![image][ref-xsc]|Returns state control object copy instance with static sampling time|
 |![image][ref-xsc]:`getErrorDelta`(![image][ref-xxx])|![image][ref-n]|Returns state control process error delta|
 |![image][ref-xsc]:`getErrorNow`(![image][ref-xxx])|![image][ref-n]|Returns state control process current error|
 |![image][ref-xsc]:`getErrorOld`(![image][ref-xxx])|![image][ref-n]|Returns state control process passed error|
@@ -94,7 +95,6 @@ The description of the API is provided in the table below.
 |![image][ref-xsc]:`remGainP`(![image][ref-xxx])|![image][ref-xsc]|Removes state control proportional term gain|
 |![image][ref-xsc]:`remGainPD`(![image][ref-xxx])|![image][ref-xsc]|Removes state control proportional term gain and derivative term gain|
 |![image][ref-xsc]:`remGainPI`(![image][ref-xxx])|![image][ref-xsc]|Removes state control proportional term gain and integral term gain|
-|![image][ref-xsc]:`remSelf`(![image][ref-xxx])|![image][ref-n]|Removes the state control from the list|
 |![image][ref-xsc]:`remTimeSample`(![image][ref-xxx])|![image][ref-xsc]|Removes state control static process time delta|
 |![image][ref-xsc]:`remWindup`(![image][ref-xxx])|![image][ref-xsc]|Removes state control windup lower bound and windup upper bound|
 |![image][ref-xsc]:`remWindupD`(![image][ref-xxx])|![image][ref-xsc]|Removes state control windup lower bound|
@@ -156,11 +156,6 @@ The description of the API is provided in the table below.
 |![image][ref-xsc]:`tuneProcCHRLR`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Chien-Hrones-Reswick method `(CHR)` load rejection|
 |![image][ref-xsc]:`tuneProcCHRSP`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Chien-Hrones-Reswick method `(CHR)` set point track|
 |![image][ref-xsc]:`tuneProcZN`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Ziegler-Nichols plant process method `(ZN)`|
-
-|ˑGeneral.functionsˑˑ|ˑOutˑ|ˑDescriptionˑ|
-|--------------------|-----|-------------|
-|`maxStControls`(![image][ref-xxx])|![image][ref-n]|Returns the upper state control count|
-|`sumStControls`(![image][ref-xxx])|![image][ref-n]|Returns the used state control count|
 
 [ref-a]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-a.png
 [ref-b]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-b.png
