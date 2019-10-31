@@ -58,17 +58,17 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`getBone`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `PhysicsBone` `ID` number|
 |![image][ref-xft]:`getCollideGroup`(![image][ref-xxx])|![image][ref-n]|Returns flash trace trace collision group enums [`COLLISION_GROUP`](https://wiki.garrysmod.com/page/Enums/COLLISION_GROUP)|
 |![image][ref-xft]:`getCopy`(![image][ref-xxx])|![image][ref-xft]|Returns flash trace copy instance of the current object|
-|![image][ref-xft]:`getCopy`(![image][ref-e])|![image][ref-xft]|Returns flash trace copy instance of the current object by entity|
-|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object by entity, length|
-|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-v])|![image][ref-xft]|Returns flash trace copy instance of the current object by entity, origin|
-|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object by entity, origin, length|
-|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-v],![image][ref-v])|![image][ref-xft]|Returns flash trace copy instance of the current object by entity, origin, direction|
-|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object by entity, origin, direction, length|
-|![image][ref-xft]:`getCopy`(![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object by length|
-|![image][ref-xft]:`getCopy`(![image][ref-v])|![image][ref-xft]|Returns flash trace copy instance of the current object by origin|
-|![image][ref-xft]:`getCopy`(![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object by origin, length|
-|![image][ref-xft]:`getCopy`(![image][ref-v],![image][ref-v])|![image][ref-xft]|Returns flash trace copy instance of the current object by origin, direction|
-|![image][ref-xft]:`getCopy`(![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object by origin, direction, length|
+|![image][ref-xft]:`getCopy`(![image][ref-e])|![image][ref-xft]|Returns flash trace copy instance of the current object changing entity|
+|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object changing entity, length|
+|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-v])|![image][ref-xft]|Returns flash trace copy instance of the current object changing entity, origin|
+|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object changing entity, origin, length|
+|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-v],![image][ref-v])|![image][ref-xft]|Returns flash trace copy instance of the current object changing entity, origin, direction|
+|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object changing entity, origin, direction, length|
+|![image][ref-xft]:`getCopy`(![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object changing length|
+|![image][ref-xft]:`getCopy`(![image][ref-v])|![image][ref-xft]|Returns flash trace copy instance of the current object changing origin|
+|![image][ref-xft]:`getCopy`(![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object changing origin, length|
+|![image][ref-xft]:`getCopy`(![image][ref-v],![image][ref-v])|![image][ref-xft]|Returns flash trace copy instance of the current object changing origin, direction|
+|![image][ref-xft]:`getCopy`(![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object changing origin, direction, length|
 |![image][ref-xft]:`getDir`(![image][ref-xxx])|![image][ref-v]|Returns flash trace direction vector|
 |![image][ref-xft]:`getDirLocal`(![image][ref-xxx])|![image][ref-v]|Returns flash trace world direction vector converted to base attachment entity local axis|
 |![image][ref-xft]:`getDirLocal`(![image][ref-a])|![image][ref-v]|Returns flash trace world direction vector converted to angle local axis|
