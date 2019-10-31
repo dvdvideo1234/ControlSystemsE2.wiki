@@ -58,6 +58,17 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`getBone`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `PhysicsBone` `ID` number|
 |![image][ref-xft]:`getCollideGroup`(![image][ref-xxx])|![image][ref-n]|Returns flash trace trace collision group enums [`COLLISION_GROUP`](https://wiki.garrysmod.com/page/Enums/COLLISION_GROUP)|
 |![image][ref-xft]:`getCopy`(![image][ref-xxx])|![image][ref-xft]|Returns flash trace copy instance of the current object|
+|![image][ref-xft]:`getCopy`(![image][ref-e])|![image][ref-xft]|Returns flash trace copy instance of the current object by entity|
+|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object by entity, length|
+|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-v])|![image][ref-xft]|Returns flash trace copy instance of the current object by entity, origin|
+|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object by entity, origin, length|
+|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-v],![image][ref-v])|![image][ref-xft]|Returns flash trace copy instance of the current object by entity, origin, direction|
+|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object by entity, origin, direction, length|
+|![image][ref-xft]:`getCopy`(![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object by length|
+|![image][ref-xft]:`getCopy`(![image][ref-v])|![image][ref-xft]|Returns flash trace copy instance of the current object by origin|
+|![image][ref-xft]:`getCopy`(![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object by origin, length|
+|![image][ref-xft]:`getCopy`(![image][ref-v],![image][ref-v])|![image][ref-xft]|Returns flash trace copy instance of the current object by origin, direction|
+|![image][ref-xft]:`getCopy`(![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object by origin, direction, length|
 |![image][ref-xft]:`getDir`(![image][ref-xxx])|![image][ref-v]|Returns flash trace direction vector|
 |![image][ref-xft]:`getDirLocal`(![image][ref-xxx])|![image][ref-v]|Returns flash trace world direction vector converted to base attachment entity local axis|
 |![image][ref-xft]:`getDirLocal`(![image][ref-a])|![image][ref-v]|Returns flash trace world direction vector converted to angle local axis|
@@ -100,9 +111,9 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`isIgnoreWorld`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace trace `IgnoreWorld` flag|
 |![image][ref-xft]:`isStartSolid`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `StartSolid` flag|
 |![image][ref-xft]:`rayNudge`(![image][ref-xxx])|![image][ref-xft]|Nudges the flash trace ray with its own direction and magniture|
-|![image][ref-xft]:`rayNudge`(![image][ref-n])|![image][ref-xft]|Nudges the flash trace ray with its own direction and argument magnitude length|
-|![image][ref-xft]:`rayNudge`(![image][ref-v])|![image][ref-xft]|Nudges the flash trace ray with argument displacement vector|
-|![image][ref-xft]:`rayNudge`(![image][ref-v],![image][ref-n])|![image][ref-xft]|Nudges the flash trace ray with argument [direction vector `|` magnitude length]|
+|![image][ref-xft]:`rayNudge`(![image][ref-n])|![image][ref-xft]|Nudges the flash trace ray with its own direction and magnitude length|
+|![image][ref-xft]:`rayNudge`(![image][ref-v])|![image][ref-xft]|Nudges the flash trace ray with displacement vector|
+|![image][ref-xft]:`rayNudge`(![image][ref-v],![image][ref-n])|![image][ref-xft]|Nudges the flash trace ray with direction vector, magnitude length|
 |![image][ref-xft]:`remBase`(![image][ref-xxx])|![image][ref-xft]|Removes the base attachment entity of the flash trace|
 |![image][ref-xft]:`remEntHitOnly`(![image][ref-e])|![image][ref-xft]|Removes the entity from the flash trace internal only hit list|
 |![image][ref-xft]:`remEntHitSkip`(![image][ref-e])|![image][ref-xft]|Removes the entity from the flash trace internal ignore hit list|
@@ -120,19 +131,19 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`setMask`(![image][ref-n])|![image][ref-xft]|Updates flash trace trace hit mask enums [`MASK`](https://wiki.garrysmod.com/page/Enums/MASK)|
 |![image][ref-xft]:`setPos`(![image][ref-v])|![image][ref-xft]|Updates the flash trace origin position|
 |![image][ref-xft]:`smpLocal`(![image][ref-xxx])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by base attachment entity local axis|
-|![image][ref-xft]:`smpLocal`(![image][ref-a])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by [base position `|` argument angle]|
+|![image][ref-xft]:`smpLocal`(![image][ref-a])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by base position, angle|
 |![image][ref-xft]:`smpLocal`(![image][ref-e])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by entity position and forward vectors|
-|![image][ref-xft]:`smpLocal`(![image][ref-e],![image][ref-a])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by argument [entity position `|` angle]|
-|![image][ref-xft]:`smpLocal`(![image][ref-e],![image][ref-v])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by argument [position `|` entity angle]|
-|![image][ref-xft]:`smpLocal`(![image][ref-v])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by [argument position `|` base angle]|
-|![image][ref-xft]:`smpLocal`(![image][ref-v],![image][ref-a])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by argument [position `|` angle]|
+|![image][ref-xft]:`smpLocal`(![image][ref-e],![image][ref-a])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by entity position, angle|
+|![image][ref-xft]:`smpLocal`(![image][ref-e],![image][ref-v])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by position, entity angle|
+|![image][ref-xft]:`smpLocal`(![image][ref-v])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by position, base angle|
+|![image][ref-xft]:`smpLocal`(![image][ref-v],![image][ref-a])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by position, angle|
 |![image][ref-xft]:`smpWorld`(![image][ref-xxx])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by the world axis|
 |![image][ref-xft]:`smpWorld`(![image][ref-a])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by entity position and angle forward|
 |![image][ref-xft]:`smpWorld`(![image][ref-e])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by entity position and forward vectors|
-|![image][ref-xft]:`smpWorld`(![image][ref-e],![image][ref-a])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by argument [entity position `|` angle]|
-|![image][ref-xft]:`smpWorld`(![image][ref-e],![image][ref-v])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by argument [position `|` entity angle]|
+|![image][ref-xft]:`smpWorld`(![image][ref-e],![image][ref-a])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by entity position, angle|
+|![image][ref-xft]:`smpWorld`(![image][ref-e],![image][ref-v])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by position, entity angle|
 |![image][ref-xft]:`smpWorld`(![image][ref-v])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by position vector and entity forward|
-|![image][ref-xft]:`smpWorld`(![image][ref-v],![image][ref-a])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by argument [position `|` angle]|
+|![image][ref-xft]:`smpWorld`(![image][ref-v],![image][ref-a])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by position, angle|
 
 [ref-a]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-a.png
 [ref-b]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-b.png
