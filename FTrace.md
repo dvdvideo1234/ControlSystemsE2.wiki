@@ -8,7 +8,7 @@ and you can use it as many times as you need, without creating a new one.
 ```
 wire_expression2_ftrace_skip > Contains trace generator blacklisted methods ( ex. `GetSkin`/`GetModel`/`IsVehicle` )
 wire_expression2_ftrace_only > Contains trace generator whitelisted methods ( ex. `GetSkin`/`GetModel`/`IsVehicle` )
-wire_expression2_ftrace_max > Contains the maximum inctances that can exist on the server ( Def. `30` )
+wire_expression2_ftrace_dprn > Stores the default status output messages streaming destination
 wire_expression2_ftrace_enst > Contains flag that enables status output messages
 ```
 
