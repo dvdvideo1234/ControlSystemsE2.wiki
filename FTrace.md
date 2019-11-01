@@ -26,9 +26,8 @@ a tracer sensor instance you can take a [look at the example](https://github.com
 ### Can you show me the methods of the class?
 The description of the API is provided in the table below.
 
-
-﻿|ˑˑˑˑˑˑˑInstance.creatorˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
-|------------------------------|-----|-------------|
+|ˑˑˑˑˑˑˑˑInstance.creatorˑˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
+|--------------------------------|-----|-------------|
 |`newFTrace`(![image][ref-xxx])|![image][ref-xft]|Returns flash trace relative to the world by zero origin position, zero direction vector, zero length distance|
 |`newFTrace`(![image][ref-n])|![image][ref-xft]|Returns flash trace relative to the world by length distance, direction vector, zero length distance|
 |`newFTrace`(![image][ref-v])|![image][ref-xft]|Returns flash trace relative to the world by origin position, zero direction vector, zero length distance|
@@ -42,7 +41,6 @@ The description of the API is provided in the table below.
 |![image][ref-e]:`setFTrace`(![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace relative to the entity by origin position, direction vector from up, length distance|
 |![image][ref-e]:`setFTrace`(![image][ref-v],![image][ref-v])|![image][ref-xft]|Returns flash trace local to the entity by origin position, direction vector, length distance from direction vector|
 |![image][ref-e]:`setFTrace`(![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace local to the entity by origin position, direction vector, length distance|
-
 
 |ˑˑˑˑˑˑˑˑˑˑˑClass.methodsˑˑˑˑˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
 |-----------------------------------|-----|-------------|
