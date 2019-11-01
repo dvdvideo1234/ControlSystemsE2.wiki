@@ -6,9 +6,9 @@ and you can use it as many times as you need, without creating a new one.
 
 ### What console variables can be used to setup it
 ```
-wire_expression2_ftrace_skip > Contains trace generator blacklisted methods ( ex. GetSkin/GetModel/IsVehicle )
-wire_expression2_ftrace_only > Contains trace generator whitelisted methods ( ex. GetSkin/GetModel/IsVehicle )
-wire_expression2_ftrace_max > Contains the maximum inctances that can exist on the server ( def. 30 )
+wire_expression2_ftrace_skip > Contains trace generator blacklisted methods ( ex. `GetSkin`/`GetModel`/`IsVehicle` )
+wire_expression2_ftrace_only > Contains trace generator whitelisted methods ( ex. `GetSkin`/`GetModel`/`IsVehicle` )
+wire_expression2_ftrace_max > Contains the maximum inctances that can exist on the server ( Def. `30` )
 wire_expression2_ftrace_enst > Contains flag that enables status output messages
 ```
 
@@ -26,7 +26,7 @@ a tracer sensor instance you can take a [look at the example](https://github.com
 ### Can you show me the methods of the class?
 The description of the API is provided in the table below.
 
-|ˑˑˑˑˑˑˑInstance.creatorˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
+﻿|ˑˑˑˑˑˑˑInstance.creatorˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
 |------------------------------|-----|-------------|
 |`newFTrace`(![image][ref-xxx])|![image][ref-xft]|Returns flash trace relative to the world by zero origin position, zero direction vector, zero length distance|
 |`newFTrace`(![image][ref-n])|![image][ref-xft]|Returns flash trace relative to the world by length distance, direction vector, zero length distance|
@@ -171,3 +171,4 @@ The description of the API is provided in the table below.
 [ref-xft]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xft.png
 [ref-xsc]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xsc.png
 [ref-xxx]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xxx.png
+
