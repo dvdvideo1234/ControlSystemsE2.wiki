@@ -21,7 +21,7 @@ That is used because the trace length must always be positive so the direction i
 
 ### Do you have an example by any chance?
 The internal type of the class is `xft` and internal expression type `ftrace`, so to create 
-a tracer instance you can take a [look at the example](https://github.com/dvdvideo1234/ControlSystemsE2/blob/master/data/Expression2/e2_code_test_ftracer.txt).
+a tracer instance you can take a [look at the example](https://github.com/dvdvideo1234/ControlSystemsE2/blob/master/data/Expression2/e2_code_test_ftrace.txt).
 
 ### Can you show me the methods of the class?
 The description of the API is provided in the table below.
