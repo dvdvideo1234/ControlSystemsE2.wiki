@@ -6,17 +6,17 @@ and you can use it as many times as you need, without creating a new one.
 
 ### What console variables can be used to setup it
 ```
-wire_expression2_stcontrol_max > Contains the maximum inctances that can exist on the server ( def. 20 )
 wire_expression2_stcontrol_enst > Contains flag that enables status output messages
+wire_expression2_stcontrol_dprn > Stores the default status output messages streaming destination
 ```
 
 ### How to create an instance then?
-You can create a controller object by calling one of the dedicated factories `newStControl` below 
+You can create a controller object by calling one of the dedicated creators `newStControl` below 
 either with an argument of sampling time to make the sampling time static or without
 a parameter to make it take the value dynamically as some other thing may slow down the E2.
 Then you must activate the instance `setIsActive(1)` to enable it to calculate the control signal,
 apply the current state values `setState` and retrieve the control signal afterwards by calling
-`getControl%`.
+`getControl(...)`.
 
 ### Do you have an example by any chance?
 The internal type of the class is `xsc` and internal expression type `stcontrol`, so to create 
