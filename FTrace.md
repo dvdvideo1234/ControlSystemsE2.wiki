@@ -13,15 +13,15 @@ wire_expression2_ftrace_enst > Contains flag that enables status output messages
 ```
 
 ### How to create an instance then?
-You can create a local trace sensor object by attaching it to a base entity. When sampled
+You can create a local trace object by attaching it to a base entity. When sampled
 locally, it will use this attachment entity to orient its direction and length in pure Lua.
 You can also call the class constructor without an entity to make it world-space based.
-Remember that negating the trace sensor length will result in negating the trace direction.
-That is used because the trace sensor length must always be positive so the direction is reversed instead.
+Remember that negating the trace length will result in negating the trace direction.
+That is used because the trace length must always be positive so the direction is reversed instead.
 
 ### Do you have an example by any chance?
 The internal type of the class is `xft` and internal expression type `ftrace`, so to create 
-a tracer sensor instance you can take a [look at the example](https://github.com/dvdvideo1234/ControlSystemsE2/blob/master/data/Expression2/e2_code_test_ftracer.txt).
+a tracer instance you can take a [look at the example](https://github.com/dvdvideo1234/ControlSystemsE2/blob/master/data/Expression2/e2_code_test_ftracer.txt).
 
 ### Can you show me the methods of the class?
 The description of the API is provided in the table below.
