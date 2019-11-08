@@ -31,8 +31,8 @@ The description of the API is provided in the table below.
 |`newStControl`(![image][ref-n])|![image][ref-xsc]|Returns state control object with static sampling time|
 |`noStControl`(![image][ref-xxx])|![image][ref-xsc]|Returns invalid state control object|
 
-|            Class methods            | Out | Description |
-|-------------------------------------|-----|-------------|
+|           Class methods            | Out | Description |
+|------------------------------------|-----|-------------|
 |![image][ref-xsc]:`dumpItem`(![image][ref-n])|![image][ref-xsc]|Dumps state control to the chat area by number identifier|
 |![image][ref-xsc]:`dumpItem`(![image][ref-s])|![image][ref-xsc]|Dumps state control to the chat area by string identifier|
 |![image][ref-xsc]:`dumpItem`(![image][ref-s],![image][ref-n])|![image][ref-xsc]|Dumps state control by number identifier in the specified area by first argument|
