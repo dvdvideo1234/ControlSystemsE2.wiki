@@ -26,7 +26,7 @@ a tracer instance you can take a [look at the example](https://github.com/dvdvid
 ### Can you show me the methods of the class?
 The description of the API is provided in the table below.
 
-|ˑˑˑˑˑˑˑˑInstance.creatorˑˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
+|        Instance.creator        | Out | Description |
 |--------------------------------|-----|-------------|
 |`newFTrace`(![image][ref-xxx])|![image][ref-xft]|Returns flash trace relative to the world by zero origin position, zero direction vector, zero length distance|
 |`newFTrace`(![image][ref-n])|![image][ref-xft]|Returns flash trace relative to the world by length distance, direction vector, zero length distance|
@@ -42,7 +42,7 @@ The description of the API is provided in the table below.
 |![image][ref-e]:`setFTrace`(![image][ref-v],![image][ref-v])|![image][ref-xft]|Returns flash trace local to the entity by origin position, direction vector, length distance from direction vector|
 |![image][ref-e]:`setFTrace`(![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace local to the entity by origin position, direction vector, length distance|
 
-|ˑˑˑˑˑˑˑˑˑˑˑClass.methodsˑˑˑˑˑˑˑˑˑˑˑ|ˑOutˑ|ˑDescriptionˑ|
+|           Class.methods           | Out | Description |
 |-----------------------------------|-----|-------------|
 |![image][ref-xft]:`addEntHitOnly`(![image][ref-e])|![image][ref-xft]|Adds the entity to the flash trace internal only hit list|
 |![image][ref-xft]:`addEntHitSkip`(![image][ref-e])|![image][ref-xft]|Adds the entity to the flash trace internal ignore hit list|
