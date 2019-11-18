@@ -17,10 +17,10 @@
 `║       ╚═══`[`gmod_wire_expression2`][ref-17-gmod%5Fwire%5Fexpression2]  
 `║           ╚═══`[`core`][ref-18-core]  
 `║               ╚═══`[`custom`][ref-19-custom]  
-`║                   ╠═══`[`cl_ftrace.lua`][ref-20-cl%5Fftrace.lua] [13kB] --> Tracer class API description  
-`║                   ╠═══`[`cl_stcontrol.lua`][ref-21-cl%5Fstcontrol.lua] [12kB] --> Tracer class API description  
-`║                   ╠═══`[`ftrace.lua`][ref-22-ftrace.lua] [32kB] --> Tracer class API implementation  
-`║                   ╚═══`[`stcontrol.lua`][ref-23-stcontrol.lua] [34kB] --> Tracer class API implementation  
+`║                   ╠═══`[`cl_ftrace.lua`][ref-20-cl%5Fftrace.lua] [13kB] --> [FTrace](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/FTrace) class API description  
+`║                   ╠═══`[`cl_stcontrol.lua`][ref-21-cl%5Fstcontrol.lua] [12kB] --> [FTrace](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/FTrace) class API description  
+`║                   ╠═══`[`ftrace.lua`][ref-22-ftrace.lua] [32kB] --> [StControl](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/StControl) class API implementation  
+`║                   ╚═══`[`stcontrol.lua`][ref-23-stcontrol.lua] [34kB] --> [StControl](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/StControl) class API implementation  
 `╠═══`[`readme.md`][ref-24-readme.md] [1kB]  
 `╚═══`[`workshop_publish.bat`][ref-25-workshop%5Fpublish.bat] [1kB] --> Automatic workshop publisher for windows  
 
