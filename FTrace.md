@@ -4,7 +4,7 @@ instance that is designed to be `@persist`and initialized in expression
 `first() || dupefinished()`. That way you create the tracer instance once
 and you can use it as many times as you need, without creating a new one.
 
-### What console variables can be used to setup it
+### What console variables can be used to setup it?
 ```
 wire_expression2_ftrace_skip > Contains trace generator blacklisted methods ( ex. `GetSkin`/`GetModel`/`IsVehicle` )
 wire_expression2_ftrace_only > Contains trace generator whitelisted methods ( ex. `GetSkin`/`GetModel`/`IsVehicle` )
@@ -21,12 +21,12 @@ That is used because the trace length must always be positive so the direction i
 
 ### Do you have an example by any chance?
 The internal type of the class is `xft` and internal expression type `ftrace`, so to create 
-a tracer instance you can take a [look at the example](https://github.com/dvdvideo1234/ControlSystemsE2/blob/master/data/Expression2/e2_code_test_ftrace.txt).
+a tracer instance you can take a [look at the example][ref_example].
 
 ### Can you show me the methods of the class?
 The description of the API is provided in the table below.
 
-|       Instance creator        | Out | Description |
+|        Instance creator        | Out | Description |
 |--------------------------------|-----|-------------|
 |`newFTrace`(![image][ref-xxx])|![image][ref-xft]|Returns flash trace relative to the world by zero origin position, zero direction vector, zero length distance|
 |`newFTrace`(![image][ref-n])|![image][ref-xft]|Returns flash trace relative to the world by length distance, direction vector, zero length distance|
@@ -35,14 +35,8 @@ The description of the API is provided in the table below.
 |`newFTrace`(![image][ref-v],![image][ref-v])|![image][ref-xft]|Returns flash trace relative to the world by origin position, direction vector, length distance from direction vector|
 |`newFTrace`(![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace relative to the world by origin position, direction vector, length distance|
 |`noFTrace`(![image][ref-xxx])|![image][ref-xft]|Returns invalid flash trace object|
-|![image][ref-e]:`setFTrace`(![image][ref-xxx])|![image][ref-xft]|Returns flash trace local to the entity by zero origin position, zero direction vector, zero length distance|
-|![image][ref-e]:`setFTrace`(![image][ref-n])|![image][ref-xft]|Returns flash trace relative to the entity by length distance, direction vector, zero length distance|
-|![image][ref-e]:`setFTrace`(![image][ref-v])|![image][ref-xft]|Returns flash trace local to the entity by origin position, zero direction vector, zero length distance|
-|![image][ref-e]:`setFTrace`(![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace relative to the entity by origin position, direction vector from up, length distance|
-|![image][ref-e]:`setFTrace`(![image][ref-v],![image][ref-v])|![image][ref-xft]|Returns flash trace local to the entity by origin position, direction vector, length distance from direction vector|
-|![image][ref-e]:`setFTrace`(![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace local to the entity by origin position, direction vector, length distance|
 
-|          Class methods           | Out | Description |
+|           Class methods           | Out | Description |
 |-----------------------------------|-----|-------------|
 |![image][ref-xft]:`addEntHitOnly`(![image][ref-e])|![image][ref-xft]|Adds the entity to the flash trace internal only hit list|
 |![image][ref-xft]:`addEntHitSkip`(![image][ref-e])|![image][ref-xft]|Adds the entity to the flash trace internal ignore hit list|
@@ -54,8 +48,9 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`dumpItem`(![image][ref-s])|![image][ref-xft]|Dumps the flash trace to the chat area by string identifier|
 |![image][ref-xft]:`dumpItem`(![image][ref-s],![image][ref-n])|![image][ref-xft]|Dumps the flash trace by number identifier in the specified area by first argument|
 |![image][ref-xft]:`dumpItem`(![image][ref-s],![image][ref-s])|![image][ref-xft]|Dumps the flash trace by string identifier in the specified area by first argument|
-|![image][ref-xft]:`getBase`(![image][ref-xxx])|![image][ref-e]|Returns the base attachment entity of the flash trace|
+|![image][ref-xft]:`getBase`(![image][ref-xxx])|![image][ref-e]|Returns the flash trace base attachment entity if available|
 |![image][ref-xft]:`getBone`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `PhysicsBone` `ID` number|
+|![image][ref-xft]:`getChip`(![image][ref-xxx])|![image][ref-e]|Returns the flash trace auto-assigned expression chip entity|
 |![image][ref-xft]:`getCollideGroup`(![image][ref-xxx])|![image][ref-n]|Returns flash trace trace collision group enums [`COLLISION_GROUP`](https://wiki.garrysmod.com/page/Enums/COLLISION_GROUP)|
 |![image][ref-xft]:`getCopy`(![image][ref-xxx])|![image][ref-xft]|Returns flash trace copy instance of the current object|
 |![image][ref-xft]:`getCopy`(![image][ref-e])|![image][ref-xft]|Returns flash trace copy instance of the current object using other entity|
@@ -129,7 +124,7 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`remHitOnly`(![image][ref-s],![image][ref-s])|![image][ref-xft]|Removes the option from the flash trace internal only hit list|
 |![image][ref-xft]:`remHitSkip`(![image][ref-s],![image][ref-n])|![image][ref-xft]|Removes the option from the flash trace internal ignore hit list|
 |![image][ref-xft]:`remHitSkip`(![image][ref-s],![image][ref-s])|![image][ref-xft]|Removes the option from the flash trace internal ignore hit list|
-|![image][ref-xft]:`setBase`(![image][ref-e])|![image][ref-xft]|Updates the base attachment entity of the flash trace|
+|![image][ref-xft]:`setBase`(![image][ref-e])|![image][ref-xft]|Updates the flash trace base attachment entity|
 |![image][ref-xft]:`setCollideGroup`(![image][ref-n])|![image][ref-xft]|Updates flash trace trace collision group enums [`COLLISION_GROUP`](https://wiki.garrysmod.com/page/Enums/COLLISION_GROUP)|
 |![image][ref-xft]:`setDir`(![image][ref-v])|![image][ref-xft]|Updates the flash trace direction vector|
 |![image][ref-xft]:`setIsIgnoreWorld`(![image][ref-n])|![image][ref-xft]|Updates the flash trace trace `IgnoreWorld` flag|
@@ -150,6 +145,15 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`smpWorld`(![image][ref-e],![image][ref-v])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by position, entity angle|
 |![image][ref-xft]:`smpWorld`(![image][ref-v])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by position vector and entity forward|
 |![image][ref-xft]:`smpWorld`(![image][ref-v],![image][ref-a])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by position, angle|
+
+| General functions  | Out | Description |
+|--------------------|-----|-------------|
+|![image][ref-e]:`setFTrace`(![image][ref-xxx])|![image][ref-xft]|Returns flash trace local to the entity by zero origin position, zero direction vector, zero length distance|
+|![image][ref-e]:`setFTrace`(![image][ref-n])|![image][ref-xft]|Returns flash trace relative to the entity by length distance, direction vector, zero length distance|
+|![image][ref-e]:`setFTrace`(![image][ref-v])|![image][ref-xft]|Returns flash trace local to the entity by origin position, zero direction vector, zero length distance|
+|![image][ref-e]:`setFTrace`(![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace relative to the entity by origin position, direction vector from up, length distance|
+|![image][ref-e]:`setFTrace`(![image][ref-v],![image][ref-v])|![image][ref-xft]|Returns flash trace local to the entity by origin position, direction vector, length distance from direction vector|
+|![image][ref-e]:`setFTrace`(![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace local to the entity by origin position, direction vector, length distance|
 
 [ref-a]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-a.png
 [ref-b]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-b.png
@@ -172,3 +176,4 @@ The description of the API is provided in the table below.
 [ref-xsc]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xsc.png
 [ref-xxx]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-xxx.png
 
+[ref_example]: https://github.com/dvdvideo1234/ControlSystemsE2/blob/master/data/Expression2/e2_code_test_ftrace.txt
