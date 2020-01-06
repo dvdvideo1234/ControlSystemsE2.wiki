@@ -117,9 +117,9 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`rayNudge`(![image][ref-v],![image][ref-n])|![image][ref-xft]|Nudges the flash trace ray with direction vector, magnitude length|
 |![image][ref-xft]:`remBase`(![image][ref-xxx])|![image][ref-xft]|Removes the base attachment entity of the flash trace|
 |![image][ref-xft]:`remEntHit`(![image][ref-xxx])|![image][ref-xft]|Removes all the entities from the flash trace internal hit list|
-|![image][ref-xft]:`remEntHitOnly`(![image][ref-xxx])|![image][ref-xft]||
+|![image][ref-xft]:`remEntHitOnly`(![image][ref-xxx])|![image][ref-xft]|Removes all the entities from the flash trace internal only hit list|
 |![image][ref-xft]:`remEntHitOnly`(![image][ref-e])|![image][ref-xft]|Removes the entity from the flash trace internal only hit list|
-|![image][ref-xft]:`remEntHitSkip`(![image][ref-xxx])|![image][ref-xft]||
+|![image][ref-xft]:`remEntHitSkip`(![image][ref-xxx])|![image][ref-xft]|Removes all the entities from the flash trace internal ignore hit list|
 |![image][ref-xft]:`remEntHitSkip`(![image][ref-e])|![image][ref-xft]|Removes the entity from the flash trace internal ignore hit list|
 |![image][ref-xft]:`remHit`(![image][ref-xxx])|![image][ref-xft]|Removes all the options from the flash trace internal hit preferences|
 |![image][ref-xft]:`remHit`(![image][ref-s])|![image][ref-xft]|Removes the option from the flash trace internal hit preferences|
