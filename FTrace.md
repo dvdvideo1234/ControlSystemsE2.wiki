@@ -92,9 +92,9 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`getPosWorld`(![image][ref-xxx])|![image][ref-v]|Returns flash trace local origin position converted to base attachment entity world axis|
 |![image][ref-xft]:`getPosWorld`(![image][ref-e])|![image][ref-v]|Returns flash trace local origin position converted to entity world axis|
 |![image][ref-xft]:`getPosWorld`(![image][ref-v],![image][ref-a])|![image][ref-v]|Returns flash trace local origin position converted to position/angle world axis|
-|![image][ref-xft]:`getStart`(![image][ref-xxx])|![image][ref-v]|Returns flash trace trace start poisition sent to [`trace-line`](https://wiki.garrysmod.com/page/util/TraceLine)|
+|![image][ref-xft]:`getStart`(![image][ref-xxx])|![image][ref-v]|Returns flash trace trace start position sent to [`trace-line`](https://wiki.garrysmod.com/page/util/TraceLine)|
 |![image][ref-xft]:`getStartPos`(![image][ref-xxx])|![image][ref-v]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `StartPos` vector|
-|![image][ref-xft]:`getStop`(![image][ref-xxx])|![image][ref-v]|Returns flash trace trace stop poisition sent to [`trace-line`](https://wiki.garrysmod.com/page/util/TraceLine)|
+|![image][ref-xft]:`getStop`(![image][ref-xxx])|![image][ref-v]|Returns flash trace trace stop position sent to [`trace-line`](https://wiki.garrysmod.com/page/util/TraceLine)|
 |![image][ref-xft]:`getSurfPropsID`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `SurfaceProps` `ID` type number|
 |![image][ref-xft]:`getSurfPropsName`(![image][ref-xxx])|![image][ref-s]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `SurfaceProps` `ID` type name string|
 |![image][ref-xft]:`isAllSolid`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `AllSolid` flag|
@@ -111,12 +111,15 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`rayMul`(![image][ref-n])|![image][ref-xft]|Expands the flash trace ray with a number|
 |![image][ref-xft]:`rayMul`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xft]|Expands the flash trace ray each component individually using three numbers|
 |![image][ref-xft]:`rayMul`(![image][ref-v])|![image][ref-xft]|Expands the flash trace ray each component individually using a vector|
-|![image][ref-xft]:`rayNudge`(![image][ref-xxx])|![image][ref-xft]|Nudges the flash trace ray with its own direction and magniture|
+|![image][ref-xft]:`rayNudge`(![image][ref-xxx])|![image][ref-xft]|Nudges the flash trace ray with its own direction and magnitude|
 |![image][ref-xft]:`rayNudge`(![image][ref-n])|![image][ref-xft]|Nudges the flash trace ray with its own direction and magnitude length|
 |![image][ref-xft]:`rayNudge`(![image][ref-v])|![image][ref-xft]|Nudges the flash trace ray with displacement vector|
 |![image][ref-xft]:`rayNudge`(![image][ref-v],![image][ref-n])|![image][ref-xft]|Nudges the flash trace ray with direction vector, magnitude length|
 |![image][ref-xft]:`remBase`(![image][ref-xxx])|![image][ref-xft]|Removes the base attachment entity of the flash trace|
+|![image][ref-xft]:`remEntHit`(![image][ref-xxx])|![image][ref-xft]|Removes all the entities from the flash trace internal hit list|
+|![image][ref-xft]:`remEntHitOnly`(![image][ref-xxx])|![image][ref-xft]||
 |![image][ref-xft]:`remEntHitOnly`(![image][ref-e])|![image][ref-xft]|Removes the entity from the flash trace internal only hit list|
+|![image][ref-xft]:`remEntHitSkip`(![image][ref-xxx])|![image][ref-xft]||
 |![image][ref-xft]:`remEntHitSkip`(![image][ref-e])|![image][ref-xft]|Removes the entity from the flash trace internal ignore hit list|
 |![image][ref-xft]:`remHit`(![image][ref-xxx])|![image][ref-xft]|Removes all the options from the flash trace internal hit preferences|
 |![image][ref-xft]:`remHit`(![image][ref-s])|![image][ref-xft]|Removes the option from the flash trace internal hit preferences|
