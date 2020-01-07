@@ -14,12 +14,12 @@ instance that is designed to be `@persist`and initialized in expression
 and you can use it as many times as you need, without creating a new one.
 
 ### What console variables can be used to setup it?
-
-`wire_expression2_ftrace_skip` > Contains trace generator blacklisted methods ( ex. `GetSkin`/`GetModel`/`IsVehicle` )  
-`wire_expression2_ftrace_only` > Contains trace generator whitelisted methods ( ex. `GetSkin`/`GetModel`/`IsVehicle` )  
+```
+wire_expression2_ftrace_skip > Contains trace generator blacklisted methods ( ex. GetSkin/GetModel/IsVehicle )
+wire_expression2_ftrace_only > Contains trace generator whitelisted methods ( ex. GetSkin/GetModel/IsVehicle )
 wire_expression2_ftrace_dprn > Stores the default status output messages streaming destination
 wire_expression2_ftrace_enst > Contains flag that enables status output messages
-
+```
 
 ### How to create an instance then?
 You can create a trace object by calling one of the dedicated creators `newFTrace` below
