@@ -39,13 +39,13 @@ an instance you can take a [look at the example][ref_example].
 The description of the API is provided in the table below.
 
 |  Instance creator  | Out | Description |
-|--------------------|-----|-------------|
+|:-------------------|:---:|:------------|
 |`newStControl`(![image][ref-xxx])|![image][ref-xsc]|Returns state control object with dynamic sampling time|
 |`newStControl`(![image][ref-n])|![image][ref-xsc]|Returns state control object with static sampling time|
 |`noStControl`(![image][ref-xxx])|![image][ref-xsc]|Returns invalid state control object|
 
 |           Class methods           | Out | Description |
-|-----------------------------------|-----|-------------|
+|:----------------------------------|:---:|:------------|
 |![image][ref-xsc]:`dumpItem`(![image][ref-n])|![image][ref-xsc]|Dumps state control to the chat area by number identifier|
 |![image][ref-xsc]:`dumpItem`(![image][ref-s])|![image][ref-xsc]|Dumps state control to the chat area by string identifier|
 |![image][ref-xsc]:`dumpItem`(![image][ref-s],![image][ref-n])|![image][ref-xsc]|Dumps state control by number identifier in the specified area by first argument|
