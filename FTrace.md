@@ -38,7 +38,7 @@ a tracer instance you can take a [look at the example][ref_example].
 The description of the API is provided in the table below.
 
 |        Instance creator        | Out | Description |
-|--------------------------------|-----|-------------|
+|:-------------------------------|:---:|:------------|
 |`newFTrace`(![image][ref-xxx])|![image][ref-xft]|Returns flash trace relative to the world by zero origin position, zero direction vector, zero length distance|
 |`newFTrace`(![image][ref-n])|![image][ref-xft]|Returns flash trace relative to the world by length distance, direction vector, zero length distance|
 |`newFTrace`(![image][ref-v])|![image][ref-xft]|Returns flash trace relative to the world by origin position, zero direction vector, zero length distance|
@@ -47,8 +47,8 @@ The description of the API is provided in the table below.
 |`newFTrace`(![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace relative to the world by origin position, direction vector, length distance|
 |`noFTrace`(![image][ref-xxx])|![image][ref-xft]|Returns invalid flash trace object|
 
-|           Class methods           | Out | Description |
-|-----------------------------------|-----|-------------|
+|           Class methods           |Out| Description |
+|:----------------------------------|:-:|:------------|
 |![image][ref-xft]:`addEntHitOnly`(![image][ref-e])|![image][ref-xft]|Adds the entity to the flash trace internal only hit list|
 |![image][ref-xft]:`addEntHitSkip`(![image][ref-e])|![image][ref-xft]|Adds the entity to the flash trace internal ignore hit list|
 |![image][ref-xft]:`addHitOnly`(![image][ref-s],![image][ref-n])|![image][ref-xft]|Adds the option to the flash trace internal hit only list|
@@ -167,7 +167,7 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`smpWorld`(![image][ref-v],![image][ref-a])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) by position, angle|
 
 |    General functions    | Out | Description |
-|-------------------------|-----|-------------|
+|:------------------------|:---:|:------------|
 |![image][ref-e]:`setFTrace`(![image][ref-xxx])|![image][ref-xft]|Returns flash trace local to the entity by zero origin position, zero direction vector, zero length distance|
 |![image][ref-e]:`setFTrace`(![image][ref-n])|![image][ref-xft]|Returns flash trace relative to the entity by length distance, direction vector, zero length distance|
 |![image][ref-e]:`setFTrace`(![image][ref-v])|![image][ref-xft]|Returns flash trace local to the entity by origin position, zero direction vector, zero length distance|
