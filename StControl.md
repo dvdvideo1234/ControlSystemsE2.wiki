@@ -63,7 +63,7 @@ The description of the API is provided in the table below.
 |![image][ref-xsc]:`getCopy`(![image][ref-n])|![image][ref-xsc]|Returns state control object copy instance with static sampling time|
 |![image][ref-xsc]:`getErrorDelta`(![image][ref-xxx])|![image][ref-n]|Returns state control process error delta|
 |![image][ref-xsc]:`getErrorNow`(![image][ref-xxx])|![image][ref-n]|Returns state control process current error|
-|![image][ref-xsc]:`getErrorOld`(![image][ref-xxx])|![image][ref-n]|Returns state control process passed error|
+|![image][ref-xsc]:`getErrorPast`(![image][ref-xxx])|![image][ref-n]|Returns state control process passed error|
 |![image][ref-xsc]:`getGain`(![image][ref-xxx])|![image][ref-r]|Returns state control proportional term gain, integral term gain and derivative term gain|
 |![image][ref-xsc]:`getGain`(![image][ref-xxx])|![image][ref-v]|Returns state control proportional term gain, integral term gain and derivative term gain|
 |![image][ref-xsc]:`getGainD`(![image][ref-xxx])|![image][ref-n]|Returns state control derivative term gain|
@@ -90,20 +90,21 @@ The description of the API is provided in the table below.
 |![image][ref-xsc]:`getTimeBench`(![image][ref-xxx])|![image][ref-n]|Returns state control process benchmark time|
 |![image][ref-xsc]:`getTimeDelta`(![image][ref-xxx])|![image][ref-n]|Returns state control dynamic process time delta|
 |![image][ref-xsc]:`getTimeNow`(![image][ref-xxx])|![image][ref-n]|Returns state control process current time|
-|![image][ref-xsc]:`getTimeOld`(![image][ref-xxx])|![image][ref-n]|Returns state control process passed time|
+|![image][ref-xsc]:`getTimePast`(![image][ref-xxx])|![image][ref-n]|Returns state control process passed time|
 |![image][ref-xsc]:`getTimeRatio`(![image][ref-xxx])|![image][ref-n]|Returns state control process time ratio|
 |![image][ref-xsc]:`getTimeSample`(![image][ref-xxx])|![image][ref-n]|Returns state control static process time delta|
 |![image][ref-xsc]:`getType`(![image][ref-xxx])|![image][ref-s]|Returns state control control type|
 |![image][ref-xsc]:`getWindup`(![image][ref-xxx])|![image][ref-r]|Returns state control windup lower bound and windup upper bound|
 |![image][ref-xsc]:`getWindup`(![image][ref-xxx])|![image][ref-xv2]|Returns state control windup lower bound and windup upper bound|
-|![image][ref-xsc]:`getWindupD`(![image][ref-xxx])|![image][ref-n]|Returns state control windup lower bound|
-|![image][ref-xsc]:`getWindupU`(![image][ref-xxx])|![image][ref-n]|Returns state control windup upper bound|
+|![image][ref-xsc]:`getWindupMax`(![image][ref-xxx])|![image][ref-n]|Returns state control windup upper bound|
+|![image][ref-xsc]:`getWindupMin`(![image][ref-xxx])|![image][ref-n]|Returns state control windup lower bound|
 |![image][ref-xsc]:`isActive`(![image][ref-xxx])|![image][ref-n]|Checks state control activated working flag|
 |![image][ref-xsc]:`isCombined`(![image][ref-xxx])|![image][ref-n]|Checks state control combined flag spreading proportional term gain across others|
-|![image][ref-xsc]:`isDerivative`(![image][ref-xxx])|![image][ref-n]|Checks derivative enabled flag|
-|![image][ref-xsc]:`isIntegral`(![image][ref-xxx])|![image][ref-n]|Checks integral enabled flag|
+|![image][ref-xsc]:`isDerivative`(![image][ref-xxx])|![image][ref-n]|Checks state control derivative enabled flag|
+|![image][ref-xsc]:`isIntegral`(![image][ref-xxx])|![image][ref-n]|Checks state control integral enabled flag|
 |![image][ref-xsc]:`isInverted`(![image][ref-xxx])|![image][ref-n]|Checks state control inverted feedback flag of the reference and set-point|
 |![image][ref-xsc]:`isManual`(![image][ref-xxx])|![image][ref-n]|Checks state control manual control flag|
+|![image][ref-xsc]:`isZeroCross`(![image][ref-xxx])|![image][ref-n]|Checks state control integral zero crossing flag|
 |![image][ref-xsc]:`remGain`(![image][ref-xxx])|![image][ref-xsc]|Removes state control proportional term gain, integral term gain and derivative term gain|
 |![image][ref-xsc]:`remGainD`(![image][ref-xxx])|![image][ref-xsc]|Removes state control derivative term gain|
 |![image][ref-xsc]:`remGainI`(![image][ref-xxx])|![image][ref-xsc]|Removes state control integral term gain|
@@ -113,8 +114,8 @@ The description of the API is provided in the table below.
 |![image][ref-xsc]:`remGainPI`(![image][ref-xxx])|![image][ref-xsc]|Removes state control proportional term gain and integral term gain|
 |![image][ref-xsc]:`remTimeSample`(![image][ref-xxx])|![image][ref-xsc]|Removes state control static process time delta|
 |![image][ref-xsc]:`remWindup`(![image][ref-xxx])|![image][ref-xsc]|Removes state control windup lower bound and windup upper bound|
-|![image][ref-xsc]:`remWindupD`(![image][ref-xxx])|![image][ref-xsc]|Removes state control windup lower bound|
-|![image][ref-xsc]:`remWindupU`(![image][ref-xxx])|![image][ref-xsc]|Removes state control windup upper bound|
+|![image][ref-xsc]:`remWindupMax`(![image][ref-xxx])|![image][ref-xsc]|Removes state control windup upper bound|
+|![image][ref-xsc]:`remWindupMin`(![image][ref-xxx])|![image][ref-xsc]|Removes state control windup lower bound|
 |![image][ref-xsc]:`resState`(![image][ref-xxx])|![image][ref-xsc]|Resets state control automated internal parameters|
 |![image][ref-xsc]:`setBias`(![image][ref-n])|![image][ref-xsc]|Updates state control control bias|
 |![image][ref-xsc]:`setGain`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Updates state control proportional term gain, integral term gain and derivative term gain|
@@ -138,6 +139,7 @@ The description of the API is provided in the table below.
 |![image][ref-xsc]:`setIsIntegral`(![image][ref-n])|![image][ref-xsc]|Updates integral enabled flag|
 |![image][ref-xsc]:`setIsInverted`(![image][ref-n])|![image][ref-xsc]|Updates state control inverted feedback flag of the reference and set-point|
 |![image][ref-xsc]:`setIsManual`(![image][ref-n])|![image][ref-xsc]|Updates state control manual control signal value|
+|![image][ref-xsc]:`setIsZeroCross`(![image][ref-n])|![image][ref-xsc]|Updates state control integral zero crossing flag|
 |![image][ref-xsc]:`setManual`(![image][ref-n])|![image][ref-xsc]|Updates state control manual control value|
 |![image][ref-xsc]:`setPower`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Updates state control proportional term power, integral term power and derivative term power|
 |![image][ref-xsc]:`setPower`(![image][ref-r])|![image][ref-xsc]|Updates state control proportional term power, integral term power and derivative term power|
@@ -159,8 +161,8 @@ The description of the API is provided in the table below.
 |![image][ref-xsc]:`setWindup`(![image][ref-n],![image][ref-n])|![image][ref-xsc]|Updates state control windup lower bound and windup upper bound|
 |![image][ref-xsc]:`setWindup`(![image][ref-r])|![image][ref-xsc]|Updates state control windup lower bound and windup upper bound|
 |![image][ref-xsc]:`setWindup`(![image][ref-xv2])|![image][ref-xsc]|Updates state control windup lower bound and windup upper bound|
-|![image][ref-xsc]:`setWindupD`(![image][ref-n])|![image][ref-xsc]|Updates state control windup lower bound|
-|![image][ref-xsc]:`setWindupU`(![image][ref-n])|![image][ref-xsc]|Updates state control windup upper bound|
+|![image][ref-xsc]:`setWindupMax`(![image][ref-n])|![image][ref-xsc]|Updates state control windup upper bound|
+|![image][ref-xsc]:`setWindupMin`(![image][ref-n])|![image][ref-xsc]|Updates state control windup lower bound|
 |![image][ref-xsc]:`tuneAH`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Astrom-Hagglund method (`AH`)|
 |![image][ref-xsc]:`tuneAutoZN`(![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Ziegler-Nichols auto-oscillation method (`ZN`)|
 |![image][ref-xsc]:`tuneAutoZN`(![image][ref-n],![image][ref-n],![image][ref-s])|![image][ref-xsc]|Tunes the state control using the Ziegler-Nichols auto-oscillation method with overshot option (`ZN`)|
