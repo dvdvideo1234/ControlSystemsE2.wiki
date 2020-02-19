@@ -52,10 +52,10 @@ The description of the API is provided in the table below.
 |![image][ref-xsc]:`dumpItem`(![image][ref-s])|![image][ref-xsc]|Dumps state control to the chat area by string identifier|
 |![image][ref-xsc]:`dumpItem`(![image][ref-s],![image][ref-n])|![image][ref-xsc]|Dumps state control by number identifier in the specified area by first argument|
 |![image][ref-xsc]:`dumpItem`(![image][ref-s],![image][ref-s])|![image][ref-xsc]|Dumps state control by string identifier in the specified area by first argument|
-|![image][ref-xsc]:`getBias`(![image][ref-xxx])|![image][ref-n]|Returns state control control bias|
-|![image][ref-xsc]:`getControl`(![image][ref-xxx])|![image][ref-n]|Returns state control automated control signal signal|
-|![image][ref-xsc]:`getControlTerm`(![image][ref-xxx])|![image][ref-r]|Returns state control automated control term signal|
-|![image][ref-xsc]:`getControlTerm`(![image][ref-xxx])|![image][ref-v]|Returns state control automated control term signal|
+|![image][ref-xsc]:`getBias`(![image][ref-xxx])|![image][ref-n]|Returns state control output signal bias|
+|![image][ref-xsc]:`getControl`(![image][ref-xxx])|![image][ref-n]|Returns state control automated control output signal value|
+|![image][ref-xsc]:`getControlTerm`(![image][ref-xxx])|![image][ref-r]|Returns state control automated control term signals as vector or array|
+|![image][ref-xsc]:`getControlTerm`(![image][ref-xxx])|![image][ref-v]|Returns state control automated control term signals as vector or array|
 |![image][ref-xsc]:`getControlTermD`(![image][ref-xxx])|![image][ref-n]|Returns state control derivative automated control term signal|
 |![image][ref-xsc]:`getControlTermI`(![image][ref-xxx])|![image][ref-n]|Returns state control integral automated control term signal|
 |![image][ref-xsc]:`getControlTermP`(![image][ref-xxx])|![image][ref-n]|Returns state control proportional automated control term signal|
@@ -103,7 +103,7 @@ The description of the API is provided in the table below.
 |![image][ref-xsc]:`isDerivative`(![image][ref-xxx])|![image][ref-n]|Checks state control derivative enabled flag|
 |![image][ref-xsc]:`isIntegral`(![image][ref-xxx])|![image][ref-n]|Checks state control integral enabled flag|
 |![image][ref-xsc]:`isInverted`(![image][ref-xxx])|![image][ref-n]|Checks state control inverted feedback flag of the reference and set-point|
-|![image][ref-xsc]:`isManual`(![image][ref-xxx])|![image][ref-n]|Checks state control manual control flag|
+|![image][ref-xsc]:`isManual`(![image][ref-xxx])|![image][ref-n]|Checks state control manual control signal flag|
 |![image][ref-xsc]:`isZeroCross`(![image][ref-xxx])|![image][ref-n]|Checks state control integral zero crossing flag|
 |![image][ref-xsc]:`remGain`(![image][ref-xxx])|![image][ref-xsc]|Removes state control proportional term gain, integral term gain and derivative term gain|
 |![image][ref-xsc]:`remGainD`(![image][ref-xxx])|![image][ref-xsc]|Removes state control derivative term gain|
@@ -164,17 +164,40 @@ The description of the API is provided in the table below.
 |![image][ref-xsc]:`setWindupMax`(![image][ref-n])|![image][ref-xsc]|Updates state control windup upper bound|
 |![image][ref-xsc]:`setWindupMin`(![image][ref-n])|![image][ref-xsc]|Updates state control windup lower bound|
 |![image][ref-xsc]:`tuneAH`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Astrom-Hagglund method (`AH`)|
-|![image][ref-xsc]:`tuneAutoZN`(![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Ziegler-Nichols auto-oscillation method (`ZN`)|
-|![image][ref-xsc]:`tuneAutoZN`(![image][ref-n],![image][ref-n],![image][ref-s])|![image][ref-xsc]|Tunes the state control using the Ziegler-Nichols auto-oscillation method with overshot option (`ZN`)|
-|![image][ref-xsc]:`tuneIAE`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the integral absolute error method (`IAE`)|
-|![image][ref-xsc]:`tuneISE`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the integral square error method (`ISE`)|
-|![image][ref-xsc]:`tuneITAE`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the integral of time-weighted absolute error method (`ITAE`)|
-|![image][ref-xsc]:`tuneOverCHRLR`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Chien-Hrones-Reswick method (`CHR`) load rejection `20%` overshot|
-|![image][ref-xsc]:`tuneOverCHRSP`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Chien-Hrones-Reswick method (`CHR`) set point track `20%` overshot|
-|![image][ref-xsc]:`tuneProcCC`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Choen-Coon method (`CC`)|
-|![image][ref-xsc]:`tuneProcCHRLR`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Chien-Hrones-Reswick method (`CHR`) load rejection|
-|![image][ref-xsc]:`tuneProcCHRSP`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Chien-Hrones-Reswick method (`CHR`) set point track|
+|![image][ref-xsc]:`tuneAutoZN`(![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the [`Ziegler-Nichols auto-oscillation`](https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/ZN_tunning.png) method (`ZN`)|
+|![image][ref-xsc]:`tuneAutoZN`(![image][ref-n],![image][ref-n],![image][ref-s])|![image][ref-xsc]|Tunes the state control using the [`Ziegler-Nichols auto-oscillation`](https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/ZN_tunning.png) method with overshot option (`ZN`) by type: `classic`, `pessen`, `sovers`, `novers`|
+|![image][ref-xsc]:`tuneIAE`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the [`integral absolute error`](https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/IAE_tuning.png) method (`IAE`)|
+|![image][ref-xsc]:`tuneISE`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the [`integral square error`](https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/IAE_tuning.png) method (`ISE`)|
+|![image][ref-xsc]:`tuneITAE`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the [`integral of time-weighted absolute error`](https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/IAE_tuning.png) method (`ITAE`)|
+|![image][ref-xsc]:`tuneOverCHRLR`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the [`Chien-Hrones-Reswick`](https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/CHR_tunning_dr.png) method (`CHR`) load rejection `20%` overshot|
+|![image][ref-xsc]:`tuneOverCHRSP`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the [`Chien-Hrones-Reswick`](https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/CHR_tunning_sp.png) method (`CHR`) set point track `20%` overshot|
+|![image][ref-xsc]:`tuneProcCC`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the [`Choen-Coon`](https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/CC_tuning.png) method (`CC`)|
+|![image][ref-xsc]:`tuneProcCHRLR`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the [`Chien-Hrones-Reswick`](https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/CHR_tunning_dr.png) method (`CHR`) load rejection|
+|![image][ref-xsc]:`tuneProcCHRSP`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the [`Chien-Hrones-Reswick`](https://raw.githubusercontent.com/dvdvideo1234/ControlSystemsE2/master/data/pictures/CHR_tunning_sp.png) method (`CHR`) set point track|
 |![image][ref-xsc]:`tuneProcZN`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xsc]|Tunes the state control using the Ziegler-Nichols plant process method (`ZN`)|
+
+|Icon|Internal|External|Description|
+|:---:|:---:|:---:|---|
+|![image][ref-a]|`a`|`angle`|[`Angle`](https://en.wikipedia.org/wiki/Euler_angles) class|
+|![image][ref-b]|`b`|`bone`|[`Bone`](https://github.com/wiremod/wire/wiki/Expression-2#Bone) class|
+|![image][ref-c]|`c`|`complex`|[`Complex`](https://en.wikipedia.org/wiki/Complex_number) number|
+|![image][ref-e]|`e`|`entity`|[`Entity`](https://en.wikipedia.org/wiki/Entity) class|
+|![image][ref-xm2]|`xm2`|`matrix2`|[`Matrix`](https://en.wikipedia.org/wiki/Matrix_(mathematics)) 2x2|
+|![image][ref-m]|`m`|`matrix`|[`Matrix`](https://en.wikipedia.org/wiki/Matrix_(mathematics)) 3x3|
+|![image][ref-xm4]|`xm4`|`matrix4`|[`Matrix`](https://en.wikipedia.org/wiki/Matrix_(mathematics)) 4x4|
+|![image][ref-n]|`n`|`number`|[`Number`](https://en.wikipedia.org/wiki/Number)|
+|![image][ref-q]|`q`|`quaternion`|[`Quaternion`](https://en.wikipedia.org/wiki/Quaternion)|
+|![image][ref-r]|`r`|`array`|[`Array`](https://en.wikipedia.org/wiki/Array_data_structure)|
+|![image][ref-s]|`s`|`string`|[`String`](https://en.wikipedia.org/wiki/String_(computer_science)) class|
+|![image][ref-t]|`t`|`table`|[`Table`](https://github.com/wiremod/wire/wiki/Expression-2#Table)|
+|![image][ref-xv2]|`xv2`|`vector2`|[`Vector`](https://en.wikipedia.org/wiki/Euclidean_vector) 2D class|
+|![image][ref-v]|`v`|`vector`|[`Vector`](https://en.wikipedia.org/wiki/Euclidean_vector) 3D class|
+|![image][ref-xv4]|`xv4`|`vector4`|[`Vactor`](https://en.wikipedia.org/wiki/4D_vector) 4D class|
+|![image][ref-xrd]|`xrd`|`ranger`|[`Ranger data`](https://github.com/wiremod/wire/wiki/Expression-2#BuiltIn_Ranger) class|
+|![image][ref-xwl]|`xwl`|`wirelink`|[`Wire link`](https://github.com/wiremod/wire/wiki/Expression-2#Wirelink) class|
+|![image][ref-xft]|`xft`|`ftrace`|[`Flash tracer`](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/FTracer) class|
+|![image][ref-xsc]|`xsc`|`stcontrol`|[`State controller`](https://github.com/dvdvideo1234/ControlSystemsE2/wiki/StControl) class|
+|![image][ref-xxx]|`xxx`|`void`|[`Void`](https://en.wikipedia.org/wiki/Void_type) data type|
 
 [ref-a]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-a.png
 [ref-b]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-b.png
