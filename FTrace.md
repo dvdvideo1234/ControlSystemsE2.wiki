@@ -82,12 +82,14 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`getDirWorld`(![image][ref-xxx])|![image][ref-v]|Returns flash trace local direction vector converted to base attachment entity world axis|
 |![image][ref-xft]:`getDirWorld`(![image][ref-a])|![image][ref-v]|Returns flash trace local direction vector converted to angle world axis|
 |![image][ref-xft]:`getDirWorld`(![image][ref-e])|![image][ref-v]|Returns flash trace local direction vector converted to entity world axis|
+|![image][ref-xft]:`getDisplayFlags`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `DispFlags` [`DISPSURF`](https://wiki.facepunch.com/gmod/Enums/DISPSURF) [`bitmask`](https://en.wikipedia.org/wiki/Mask_(computing))|
 |![image][ref-xft]:`getEntity`(![image][ref-xxx])|![image][ref-e]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `Entity` entity|
 |![image][ref-xft]:`getFraction`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `Fraction` in the interval `[0-1]` number|
 |![image][ref-xft]:`getFractionLS`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `FractionLeftSolid` in the interval `[0-1]` number|
 |![image][ref-xft]:`getFractionLen`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `Fraction` multiplied by its length distance number|
 |![image][ref-xft]:`getFractionLenLS`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `FractionLeftSolid` multiplied by its length distance number|
 |![image][ref-xft]:`getHitBox`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `HitBox` number|
+|![image][ref-xft]:`getHitContents`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) hit surface `Contents` [`CONTENTS`](https://wiki.facepunch.com/gmod/Enums/CONTENTS) [`bitmask`](https://en.wikipedia.org/wiki/Mask_(computing))|
 |![image][ref-xft]:`getHitGroup`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `HitGroup` group `ID` number|
 |![image][ref-xft]:`getHitNormal`(![image][ref-xxx])|![image][ref-v]|Returns flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) surface `HitNormal` vector|
 |![image][ref-xft]:`getHitPos`(![image][ref-xxx])|![image][ref-v]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `HitPos` location vector|
@@ -109,6 +111,7 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`getStop`(![image][ref-xxx])|![image][ref-v]|Returns flash trace trace stop position sent to [`trace-line`](https://wiki.garrysmod.com/page/util/TraceLine)|
 |![image][ref-xft]:`getSurfPropsID`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `SurfaceProps` `ID` type number|
 |![image][ref-xft]:`getSurfPropsName`(![image][ref-xxx])|![image][ref-s]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `SurfaceProps` `ID` type name string|
+|![image][ref-xft]:`getSurfaceFlags`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `SurfaceFlags` [`SURF`](https://wiki.facepunch.com/gmod/Enums/SURF) [`bitmask`](https://en.wikipedia.org/wiki/Mask_(computing))|
 |![image][ref-xft]:`isAllSolid`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `AllSolid` flag|
 |![image][ref-xft]:`isHit`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `Hit` flag|
 |![image][ref-xft]:`isHitNoDraw`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.garrysmod.com/page/Structures/TraceResult) `HitNoDraw` flag|
