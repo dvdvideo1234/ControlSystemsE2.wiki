@@ -49,31 +49,25 @@ The description of the API is provided in the table below.
 
 |           Class methods           | Out | Description |
 |:----------------------------------|:---:|:------------|
-|![image][ref-xft]:`addEntHitOnly`(![image][ref-e])|![image][ref-xft]|Adds the entity to the flash trace internal only hit list|
-|![image][ref-xft]:`addEntHitSkip`(![image][ref-e])|![image][ref-xft]|Adds the entity to the flash trace internal ignore hit list|
-|![image][ref-xft]:`addHitOnly`(![image][ref-s],![image][ref-n])|![image][ref-xft]|Adds the option to the flash trace internal hit only list|
-|![image][ref-xft]:`addHitOnly`(![image][ref-s],![image][ref-s])|![image][ref-xft]|Adds the option to the flash trace internal hit only list|
-|![image][ref-xft]:`addHitSkip`(![image][ref-s],![image][ref-n])|![image][ref-xft]|Adds the option to the flash trace internal ignore hit list|
-|![image][ref-xft]:`addHitSkip`(![image][ref-s],![image][ref-s])|![image][ref-xft]|Adds the option to the flash trace internal ignore hit list|
-|![image][ref-xft]:`dumpItem`(![image][ref-n])|![image][ref-xft]|Dumps the flash trace to the chat area by number identifier|
-|![image][ref-xft]:`dumpItem`(![image][ref-s])|![image][ref-xft]|Dumps the flash trace to the chat area by string identifier|
-|![image][ref-xft]:`dumpItem`(![image][ref-s],![image][ref-n])|![image][ref-xft]|Dumps the flash trace by number identifier in the specified area by first argument|
-|![image][ref-xft]:`dumpItem`(![image][ref-s],![image][ref-s])|![image][ref-xft]|Dumps the flash trace by string identifier in the specified area by first argument|
+|![image][ref-xft]:`dmpItem`(![image][ref-n])|![image][ref-xft]|Dumps the flash trace to the chat area by number identifier|
+|![image][ref-xft]:`dmpItem`(![image][ref-s])|![image][ref-xft]|Dumps the flash trace to the chat area by string identifier|
+|![image][ref-xft]:`dmpItem`(![image][ref-s],![image][ref-n])|![image][ref-xft]|Dumps the flash trace by number identifier in the specified area by first argument|
+|![image][ref-xft]:`dmpItem`(![image][ref-s],![image][ref-s])|![image][ref-xft]|Dumps the flash trace by string identifier in the specified area by first argument|
 |![image][ref-xft]:`getBase`(![image][ref-xxx])|![image][ref-e]|Returns the flash trace base attachment entity if available|
 |![image][ref-xft]:`getChip`(![image][ref-xxx])|![image][ref-e]|Returns the flash trace auto-assigned expression chip entity|
 |![image][ref-xft]:`getCollideGroup`(![image][ref-xxx])|![image][ref-n]|Returns flash trace trace collision group enums [`COLLISION_GROUP`](https://wiki.facepunch.com/gmod/Enums/COLLISION_GROUP)|
 |![image][ref-xft]:`getCopy`(![image][ref-xxx])|![image][ref-xft]|Returns flash trace copy instance of the current object|
-|![image][ref-xft]:`getCopy`(![image][ref-e])|![image][ref-xft]|Returns flash trace copy instance of the current object using other entity|
-|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object using other entity and length|
-|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-v])|![image][ref-xft]|Returns flash trace copy instance of the current object using other entity and origin|
-|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object using other entity, origin and length|
-|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-v],![image][ref-v])|![image][ref-xft]|Returns flash trace copy instance of the current object using other entity, origin and direction|
-|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object using other entity, origin, direction and length|
-|![image][ref-xft]:`getCopy`(![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object using other length|
-|![image][ref-xft]:`getCopy`(![image][ref-v])|![image][ref-xft]|Returns flash trace copy instance of the current object using other origin|
-|![image][ref-xft]:`getCopy`(![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object using other origin and length|
-|![image][ref-xft]:`getCopy`(![image][ref-v],![image][ref-v])|![image][ref-xft]|Returns flash trace copy instance of the current object using other origin and direction|
-|![image][ref-xft]:`getCopy`(![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object using other origin, direction and length|
+|![image][ref-xft]:`getCopy`(![image][ref-e])|![image][ref-xft]|Returns flash trace copy instance of the current object with other entity|
+|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object with other entity and length|
+|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-v])|![image][ref-xft]|Returns flash trace copy instance of the current object with other entity and origin|
+|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object with other entity, origin and length|
+|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-v],![image][ref-v])|![image][ref-xft]|Returns flash trace copy instance of the current object with other entity, origin and direction|
+|![image][ref-xft]:`getCopy`(![image][ref-e],![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object with other entity, origin, direction and length|
+|![image][ref-xft]:`getCopy`(![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object with other length|
+|![image][ref-xft]:`getCopy`(![image][ref-v])|![image][ref-xft]|Returns flash trace copy instance of the current object with other origin|
+|![image][ref-xft]:`getCopy`(![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object with other origin and length|
+|![image][ref-xft]:`getCopy`(![image][ref-v],![image][ref-v])|![image][ref-xft]|Returns flash trace copy instance of the current object with other origin and direction|
+|![image][ref-xft]:`getCopy`(![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash trace copy instance of the current object with other origin, direction and length|
 |![image][ref-xft]:`getDir`(![image][ref-xxx])|![image][ref-v]|Returns flash trace direction vector|
 |![image][ref-xft]:`getDirLocal`(![image][ref-xxx])|![image][ref-v]|Returns flash trace world direction vector converted to base attachment entity local axis|
 |![image][ref-xft]:`getDirLocal`(![image][ref-a])|![image][ref-v]|Returns flash trace world direction vector converted to angle local axis|
@@ -82,7 +76,9 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`getDirWorld`(![image][ref-a])|![image][ref-v]|Returns flash trace local direction vector converted to angle world axis|
 |![image][ref-xft]:`getDirWorld`(![image][ref-e])|![image][ref-v]|Returns flash trace local direction vector converted to entity world axis|
 |![image][ref-xft]:`getDisplaceFlags`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.facepunch.com/gmod/Structures/TraceResult) `DispFlags` [`DISPSURF`](https://wiki.facepunch.com/gmod/Enums/DISPSURF) [`bitmask`](https://en.wikipedia.org/wiki/Mask_(computing))|
+|![image][ref-xft]:`getEarSZ`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace entity filter array size|
 |![image][ref-xft]:`getEntity`(![image][ref-xxx])|![image][ref-e]|Returns the flash trace [`trace-result`](https://wiki.facepunch.com/gmod/Structures/TraceResult) `Entity` entity|
+|![image][ref-xft]:`getFilterMode`(![image][ref-xxx])|![image][ref-s]|Returns flash tracer filter working mode|
 |![image][ref-xft]:`getFraction`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.facepunch.com/gmod/Structures/TraceResult) `Fraction` in the interval `[0-1]` number|
 |![image][ref-xft]:`getFractionLS`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.facepunch.com/gmod/Structures/TraceResult) `FractionLeftSolid` in the interval `[0-1]` number|
 |![image][ref-xft]:`getFractionLen`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.facepunch.com/gmod/Structures/TraceResult) `Fraction` multiplied by its length distance number|
@@ -112,6 +108,18 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`getSurfPropsID`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.facepunch.com/gmod/Structures/TraceResult) `SurfaceProps` `ID` type number|
 |![image][ref-xft]:`getSurfPropsName`(![image][ref-xxx])|![image][ref-s]|Returns the flash trace [`trace-result`](https://wiki.facepunch.com/gmod/Structures/TraceResult) `SurfaceProps` `ID` type name string|
 |![image][ref-xft]:`getSurfaceFlags`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.facepunch.com/gmod/Structures/TraceResult) `SurfaceFlags` [`SURF`](https://wiki.facepunch.com/gmod/Enums/SURF) [`bitmask`](https://en.wikipedia.org/wiki/Mask_(computing))|
+|![image][ref-xft]:`insEar`(![image][ref-e])|![image][ref-xft]|Inserts the entity in the filter list|
+|![image][ref-xft]:`insEar`(![image][ref-r])|![image][ref-xft]|Inserts the entities from the array in the filter list|
+|![image][ref-xft]:`insEar`(![image][ref-t])|![image][ref-xft]|Inserts the entities from the table in the filter list|
+|![image][ref-xft]:`insEarID`(![image][ref-n])|![image][ref-xft]|Inserts the entity `ID` in the filter list|
+|![image][ref-xft]:`insEarID`(![image][ref-r])|![image][ref-xft]|Inserts the entity `ID` from the array in the filter list|
+|![image][ref-xft]:`insEarID`(![image][ref-t])|![image][ref-xft]|Inserts the entity `ID` from the table in the filter list|
+|![image][ref-xft]:`insFncOnly`(![image][ref-s],![image][ref-n])|![image][ref-xft]|Inserts the option to the flash trace internal hit only list|
+|![image][ref-xft]:`insFncOnly`(![image][ref-s],![image][ref-s])|![image][ref-xft]|Inserts the option to the flash trace internal hit only list|
+|![image][ref-xft]:`insFncOnlyEnt`(![image][ref-e])|![image][ref-xft]|Inserts the entity to the flash trace internal only hit list|
+|![image][ref-xft]:`insFncSkip`(![image][ref-s],![image][ref-n])|![image][ref-xft]|Inserts the option to the flash trace internal ignore hit list|
+|![image][ref-xft]:`insFncSkip`(![image][ref-s],![image][ref-s])|![image][ref-xft]|Inserts the option to the flash trace internal ignore hit list|
+|![image][ref-xft]:`insFncSkipEnt`(![image][ref-e])|![image][ref-xft]|Inserts the entity to the flash trace internal ignore hit list|
 |![image][ref-xft]:`isAllSolid`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.facepunch.com/gmod/Structures/TraceResult) `AllSolid` flag|
 |![image][ref-xft]:`isHit`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.facepunch.com/gmod/Structures/TraceResult) `Hit` flag|
 |![image][ref-xft]:`isHitNoDraw`(![image][ref-xxx])|![image][ref-n]|Returns the flash trace [`trace-result`](https://wiki.facepunch.com/gmod/Structures/TraceResult) `HitNoDraw` flag|
@@ -137,22 +145,30 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`rayMul`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xft]|Expands the flash trace ray each component individually using three numbers|
 |![image][ref-xft]:`rayMul`(![image][ref-v])|![image][ref-xft]|Expands the flash trace ray each component individually using a vector|
 |![image][ref-xft]:`remBase`(![image][ref-xxx])|![image][ref-xft]|Removes the base attachment entity of the flash trace|
-|![image][ref-xft]:`remEntHit`(![image][ref-xxx])|![image][ref-xft]|Removes all the entities from the flash trace internal hit list|
-|![image][ref-xft]:`remEntHitOnly`(![image][ref-xxx])|![image][ref-xft]|Removes all the entities from the flash trace internal only hit list|
-|![image][ref-xft]:`remEntHitOnly`(![image][ref-e])|![image][ref-xft]|Removes the entity from the flash trace internal only hit list|
-|![image][ref-xft]:`remEntHitSkip`(![image][ref-xxx])|![image][ref-xft]|Removes all the entities from the flash trace internal ignore hit list|
-|![image][ref-xft]:`remEntHitSkip`(![image][ref-e])|![image][ref-xft]|Removes the entity from the flash trace internal ignore hit list|
-|![image][ref-xft]:`remHit`(![image][ref-xxx])|![image][ref-xft]|Removes all the options from the flash trace internal hit preferences|
-|![image][ref-xft]:`remHit`(![image][ref-s])|![image][ref-xft]|Removes the option from the flash trace internal hit preferences|
-|![image][ref-xft]:`remHitOnly`(![image][ref-s],![image][ref-n])|![image][ref-xft]|Removes the option from the flash trace internal only hit list|
-|![image][ref-xft]:`remHitOnly`(![image][ref-s],![image][ref-s])|![image][ref-xft]|Removes the option from the flash trace internal only hit list|
-|![image][ref-xft]:`remHitSkip`(![image][ref-s],![image][ref-n])|![image][ref-xft]|Removes the option from the flash trace internal ignore hit list|
-|![image][ref-xft]:`remHitSkip`(![image][ref-s],![image][ref-s])|![image][ref-xft]|Removes the option from the flash trace internal ignore hit list|
+|![image][ref-xft]:`remEar`(![image][ref-xxx])|![image][ref-xft]|Removes all entities from the filter list|
+|![image][ref-xft]:`remEar`(![image][ref-e])|![image][ref-xft]|Removes the specified entity from the filter list|
+|![image][ref-xft]:`remEarID`(![image][ref-n])|![image][ref-xft]|Removes the specified entity by `ID` from the filter list|
+|![image][ref-xft]:`remEarN`(![image][ref-n])|![image][ref-xft]|Removes an entity using the specified sequential number|
+|![image][ref-xft]:`remFilter`(![image][ref-xxx])|![image][ref-xft]|Removes the filter from the trace configuration|
+|![image][ref-xft]:`remFnc`(![image][ref-xxx])|![image][ref-xft]|Removes all the options from the flash trace internal hit preferences|
+|![image][ref-xft]:`remFnc`(![image][ref-s])|![image][ref-xft]|Removes the option from the flash trace internal hit preferences|
+|![image][ref-xft]:`remFncEnt`(![image][ref-xxx])|![image][ref-xft]|Removes all the entities from the flash trace internal hit list|
+|![image][ref-xft]:`remFncOnly`(![image][ref-s],![image][ref-n])|![image][ref-xft]|Removes the option from the flash trace internal only hit list|
+|![image][ref-xft]:`remFncOnly`(![image][ref-s],![image][ref-s])|![image][ref-xft]|Removes the option from the flash trace internal only hit list|
+|![image][ref-xft]:`remFncOnlyEnt`(![image][ref-xxx])|![image][ref-xft]|Removes all the entities from the flash trace internal only hit list|
+|![image][ref-xft]:`remFncOnlyEnt`(![image][ref-e])|![image][ref-xft]|Removes the entity from the flash trace internal only hit list|
+|![image][ref-xft]:`remFncSkip`(![image][ref-s],![image][ref-n])|![image][ref-xft]|Removes the option from the flash trace internal ignore hit list|
+|![image][ref-xft]:`remFncSkip`(![image][ref-s],![image][ref-s])|![image][ref-xft]|Removes the option from the flash trace internal ignore hit list|
+|![image][ref-xft]:`remFncSkipEnt`(![image][ref-xxx])|![image][ref-xft]|Removes all the entities from the flash trace internal ignore hit list|
+|![image][ref-xft]:`remFncSkipEnt`(![image][ref-e])|![image][ref-xft]|Removes the entity from the flash trace internal ignore hit list|
 |![image][ref-xft]:`setBase`(![image][ref-e])|![image][ref-xft]|Updates the flash trace base attachment entity|
 |![image][ref-xft]:`setCollideGroup`(![image][ref-n])|![image][ref-xft]|Updates flash trace trace collision group enums [`COLLISION_GROUP`](https://wiki.facepunch.com/gmod/Enums/COLLISION_GROUP)|
 |![image][ref-xft]:`setDir`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-xft]|Updates the flash trace direction using three numbers|
 |![image][ref-xft]:`setDir`(![image][ref-r])|![image][ref-xft]|Updates the flash trace direction using an array|
 |![image][ref-xft]:`setDir`(![image][ref-v])|![image][ref-xft]|Updates the flash trace direction using a vector|
+|![image][ref-xft]:`setFilterEnt`(![image][ref-xxx])|![image][ref-xft]|Changes the filtering mode to entity array|
+|![image][ref-xft]:`setFilterEnt`(![image][ref-e])|![image][ref-xft]|Changes the filtering mode to entity object|
+|![image][ref-xft]:`setFilterFnc`(![image][ref-xxx])|![image][ref-xft]|Changes the filtering mode to runction routine|
 |![image][ref-xft]:`setIsIgnoreWorld`(![image][ref-n])|![image][ref-xft]|Updates the flash trace trace `IgnoreWorld` flag|
 |![image][ref-xft]:`setLen`(![image][ref-n])|![image][ref-xft]|Updates flash trace length distance|
 |![image][ref-xft]:`setMask`(![image][ref-n])|![image][ref-xft]|Updates flash trace trace hit mask enums [`MASK`](https://wiki.facepunch.com/gmod/Enums/MASK)|
@@ -173,6 +189,7 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`smpWorld`(![image][ref-e],![image][ref-v])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.facepunch.com/gmod/Structures/TraceResult) by position, entity angle|
 |![image][ref-xft]:`smpWorld`(![image][ref-v])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.facepunch.com/gmod/Structures/TraceResult) by position vector and entity forward|
 |![image][ref-xft]:`smpWorld`(![image][ref-v],![image][ref-a])|![image][ref-xft]|Samples the flash trace and updates the [`trace-result`](https://wiki.facepunch.com/gmod/Structures/TraceResult) by position, angle|
+|![image][ref-xft]:`updEarSZ`(![image][ref-xxx])|![image][ref-n]|Performs flash trace entity list refresh|
 
 |    General functions    | Out | Description |
 |:------------------------|:---:|:------------|
@@ -221,4 +238,3 @@ The description of the API is provided in the table below.
 [ref_perfe2]: https://github.com/wiremod/wire/wiki/Expression-2#performance
 [ref_timere2]: https://github.com/wiremod/wire/wiki/Expression-2#timer
 [ref_awaree2]: https://github.com/wiremod/wire/wiki/Expression-2#self-aware
-
