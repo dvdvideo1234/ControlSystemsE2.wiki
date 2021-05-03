@@ -109,7 +109,7 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`getFractionLen`(![image][ref-xxx])|![image][ref-n]|Returns the flash tracer [`trace result`][ref-14-trace result] `Fraction` multiplied by its [`length`][ref-12-length] [`distance`][ref-13-distance] [`number`][ref-9-number]|
 |![image][ref-xft]:`getFractionLenLS`(![image][ref-xxx])|![image][ref-n]|Returns the flash tracer [`trace result`][ref-14-trace result] `FractionLeftSolid` multiplied by its [`length`][ref-12-length] [`distance`][ref-13-distance] [`number`][ref-9-number]|
 |![image][ref-xft]:`getHitBox`(![image][ref-xxx])|![image][ref-n]|Returns the flash tracer [`trace result`][ref-14-trace result] `HitBox` [`number`][ref-9-number]|
-|![image][ref-xft]:`getHitContents`(![image][ref-xxx])|![image][ref-n]|[`Deprecated`][ref-25-Deprecated]. Please use the alias `get[`Contents`][ref-27-Contents](xft:)` instead !|
+|![image][ref-xft]:`getHitContents`(![image][ref-xxx])|![image][ref-n]|[`Deprecated`][ref-25-Deprecated]. Please use the alias `getContents(xft:)` instead !|
 |![image][ref-xft]:`getHitGroup`(![image][ref-xxx])|![image][ref-n]|Returns the flash tracer [`trace result`][ref-14-trace result] `HitGroup` group `ID` [`number`][ref-9-number]|
 |![image][ref-xft]:`getHitNormal`(![image][ref-xxx])|![image][ref-v]|Returns flash tracer [`trace result`][ref-14-trace result] [`surface`][ref-26-surface] `HitNormal` [`vector`][ref-6-vector]|
 |![image][ref-xft]:`getHitPos`(![image][ref-xxx])|![image][ref-v]|Returns the flash tracer [`trace result`][ref-14-trace result] `HitPos` location [`vector`][ref-6-vector]|
@@ -334,3 +334,4 @@ The description of the API is provided in the table below.
 [ref-47-SURF]: https://wiki.facepunch.com/gmod/Enums/SURF
 [ref-48-expression chip]: https://github.com/wiremod/wire/wiki/Expression-2
 [ref-49-player]: https://wiki.facepunch.com/gmod/Player
+
