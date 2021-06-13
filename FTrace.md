@@ -62,8 +62,8 @@ The description of the API is provided in the table below.
 |`newFTrace`(![image][ref-v],![image][ref-v],![image][ref-n])|![image][ref-xft]|Returns flash tracer relative to the world by [`origin`][ref-10-origin] [`position`][ref-11-position], [`direction`][ref-5-direction] [`vector`][ref-6-vector], [`length`][ref-12-length] [`distance`][ref-13-distance]|
 |`noFTrace`(![image][ref-xxx])|![image][ref-xft]|Returns invalid flash tracer object|
 
-|           Class methods           | Out | Description |
-|:----------------------------------|:---:|:------------|
+|             Class methods              | Out | Description |
+|:---------------------------------------|:---:|:------------|
 |![image][ref-xft]:`addEntHitOnly`(![image][ref-e])|![image][ref-xft]|[`Deprecated`][ref-23-Deprecated]. Please use the alias `putActionOnlyEnt(xft:e)` instead !|
 |![image][ref-xft]:`addEntHitSkip`(![image][ref-e])|![image][ref-xft]|[`Deprecated`][ref-23-Deprecated]. Please use the alias `putActionSkipEnt(xft:e)` instead !|
 |![image][ref-xft]:`addHitOnly`(![image][ref-s],![image][ref-n])|![image][ref-xft]|[`Deprecated`][ref-23-Deprecated]. Please use the alias `putActionOnly(xft:sn)` instead !|
