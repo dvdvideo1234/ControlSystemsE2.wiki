@@ -116,7 +116,7 @@ The description of the API is provided in the table below.
 |![image][ref-xft]:`getLen`(![image][ref-xxx])|![image][ref-n]|Returns flash tracer [`length`][ref-12-length] [`distance`][ref-13-distance]|
 |![image][ref-xft]:`getMask`(![image][ref-xxx])|![image][ref-n]|Returns flash tracer [`trace`][ref-2-trace] hit [`mask`][ref-39-mask] [`enums`][ref-18-enums] [`MASK`][ref-40-MASK]|
 |![image][ref-xft]:`getMatType`(![image][ref-xxx])|![image][ref-n]|Returns the flash tracer [`trace result`][ref-14-trace result] `MatType` material type [`number`][ref-9-number]|
-|![image][ref-xft]:`getMode`(![image][ref-xxx])|![image][ref-s]|Returns flash tracer [`filter`][ref-30-filter] working mode. [`Function`][ref-42-Function] ``FN`` , [`array`][ref-37-array] ``AR``, [`entity`][ref-7-entity] ``EU``, none ``NA``, invalid ``XX``|
+|![image][ref-xft]:`getMode`(![image][ref-xxx])|![image][ref-s]|Returns current flash tracer [`filter`][ref-30-filter] working mode. [`Function`][ref-42-Function] ``FN`` , [`array`][ref-37-array] ``AR``, [`entity`][ref-7-entity] ``EU``, other ``NA``, invalid ``XX``|
 |![image][ref-xft]:`getNormal`(![image][ref-xxx])|![image][ref-v]|Returns the flash tracer [`trace result`][ref-14-trace result] [`Normal`][ref-21-Normal] aim [`vector`][ref-6-vector]|
 |![image][ref-xft]:`getPhysicsBoneID`(![image][ref-xxx])|![image][ref-n]|Returns the flash tracer [`trace result`][ref-14-trace result] `PhysicsBone` `ID` [`number`][ref-9-number]|
 |![image][ref-xft]:`getPlayer`(![image][ref-xxx])|![image][ref-e]|Returns the flash tracer auto assigned [`expression chip`][ref-49-expression chip] [`player`][ref-50-player]|
